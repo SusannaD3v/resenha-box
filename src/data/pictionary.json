@@ -1,0 +1,254 @@
+[
+  {
+    "id": "p-01",
+    "category": "classico",
+    "level": "leve",
+    "difficulty": "facil",
+    "word": "Cerveja"
+  },
+  {
+    "id": "p-02",
+    "category": "classico",
+    "level": "leve",
+    "difficulty": "facil",
+    "word": "Pizza"
+  },
+  {
+    "id": "p-03",
+    "category": "classico",
+    "level": "leve",
+    "difficulty": "facil",
+    "word": "Churrasco"
+  },
+  {
+    "id": "p-04",
+    "category": "classico",
+    "level": "leve",
+    "difficulty": "facil",
+    "word": "Praia"
+  },
+  {
+    "id": "p-05",
+    "category": "classico",
+    "level": "leve",
+    "difficulty": "media",
+    "word": "Motorista de Uber"
+  },
+  {
+    "id": "p-06",
+    "category": "classico",
+    "level": "leve",
+    "difficulty": "media",
+    "word": "Boleto vencido"
+  },
+  {
+    "id": "p-07",
+    "category": "classico",
+    "level": "leve",
+    "difficulty": "media",
+    "word": "Karaokê"
+  },
+  {
+    "id": "p-08",
+    "category": "classico",
+    "level": "leve",
+    "difficulty": "media",
+    "word": "Fila do banco"
+  },
+  {
+    "id": "p-09",
+    "category": "classico",
+    "level": "leve",
+    "difficulty": "dificil",
+    "word": "Procrastinação"
+  },
+  {
+    "id": "p-10",
+    "category": "classico",
+    "level": "leve",
+    "difficulty": "dificil",
+    "word": "Áudio de 5 minutos"
+  },
+  {
+    "id": "p-11",
+    "category": "classico",
+    "level": "leve",
+    "difficulty": "dificil",
+    "word": "Home office de pijama"
+  },
+  {
+    "id": "p-12",
+    "category": "classico",
+    "level": "leve",
+    "difficulty": "dificil",
+    "word": "Wi-Fi caindo"
+  },
+  {
+    "id": "p-13",
+    "category": "classico",
+    "level": "acido",
+    "difficulty": "facil",
+    "word": "Ressaca"
+  },
+  {
+    "id": "p-14",
+    "category": "classico",
+    "level": "acido",
+    "difficulty": "facil",
+    "word": "Tinder"
+  },
+  {
+    "id": "p-15",
+    "category": "classico",
+    "level": "acido",
+    "difficulty": "facil",
+    "word": "Open bar"
+  },
+  {
+    "id": "p-16",
+    "category": "classico",
+    "level": "acido",
+    "difficulty": "facil",
+    "word": "Ex-namorado"
+  },
+  {
+    "id": "p-17",
+    "category": "classico",
+    "level": "acido",
+    "difficulty": "media",
+    "word": "Ghosting"
+  },
+  {
+    "id": "p-18",
+    "category": "classico",
+    "level": "acido",
+    "difficulty": "media",
+    "word": "Perder a comanda"
+  },
+  {
+    "id": "p-19",
+    "category": "classico",
+    "level": "acido",
+    "difficulty": "media",
+    "word": "Red flag"
+  },
+  {
+    "id": "p-20",
+    "category": "classico",
+    "level": "acido",
+    "difficulty": "media",
+    "word": "Stalkear o crush"
+  },
+  {
+    "id": "p-21",
+    "category": "classico",
+    "level": "acido",
+    "difficulty": "dificil",
+    "word": "Amnésia alcoólica"
+  },
+  {
+    "id": "p-22",
+    "category": "classico",
+    "level": "acido",
+    "difficulty": "dificil",
+    "word": "Terapia em dia"
+  },
+  {
+    "id": "p-23",
+    "category": "classico",
+    "level": "acido",
+    "difficulty": "dificil",
+    "word": "Vácuo no WhatsApp"
+  },
+  {
+    "id": "p-24",
+    "category": "classico",
+    "level": "acido",
+    "difficulty": "dificil",
+    "word": "Fofoca de escritório"
+  },
+  {
+    "id": "p-25",
+    "category": "classico",
+    "level": "sem-filtro",
+    "difficulty": "facil",
+    "word": "Motel"
+  },
+  {
+    "id": "p-26",
+    "category": "classico",
+    "level": "sem-filtro",
+    "difficulty": "facil",
+    "word": "Algemas"
+  },
+  {
+    "id": "p-27",
+    "category": "classico",
+    "level": "sem-filtro",
+    "difficulty": "facil",
+    "word": "Strip-tease"
+  },
+  {
+    "id": "p-28",
+    "category": "classico",
+    "level": "sem-filtro",
+    "difficulty": "facil",
+    "word": "Chupão"
+  },
+  {
+    "id": "p-29",
+    "category": "classico",
+    "level": "sem-filtro",
+    "difficulty": "media",
+    "word": "Beijo triplo"
+  },
+  {
+    "id": "p-30",
+    "category": "classico",
+    "level": "sem-filtro",
+    "difficulty": "media",
+    "word": "Caminhada da vergonha"
+  },
+  {
+    "id": "p-31",
+    "category": "classico",
+    "level": "sem-filtro",
+    "difficulty": "media",
+    "word": "Nude vazado"
+  },
+  {
+    "id": "p-32",
+    "category": "classico",
+    "level": "sem-filtro",
+    "difficulty": "media",
+    "word": "Banheira de espuma"
+  },
+  {
+    "id": "p-33",
+    "category": "classico",
+    "level": "sem-filtro",
+    "difficulty": "dificil",
+    "word": "Sexo casual"
+  },
+  {
+    "id": "p-34",
+    "category": "classico",
+    "level": "sem-filtro",
+    "difficulty": "dificil",
+    "word": "Fetiche secreto"
+  },
+  {
+    "id": "p-35",
+    "category": "classico",
+    "level": "sem-filtro",
+    "difficulty": "dificil",
+    "word": "Flagra no carro"
+  },
+  {
+    "id": "p-36",
+    "category": "classico",
+    "level": "sem-filtro",
+    "difficulty": "dificil",
+    "word": "Vizinho ouvindo tudo"
+  }
+]

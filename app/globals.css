@@ -1,0 +1,178 @@
+@import "tailwindcss";
+
+:root {
+  /* Core Studio Palette */
+  --background: #0e1026;
+  --foreground: #fff6e5;
+  --surface: #171b3a;
+  --surface-elevated: #212650;
+  --surface-deep: #090b1a;
+  --border-subtle: rgba(255, 246, 229, 0.14);
+  --border-ink: #090b1a;
+
+  /* Semantic Accents */
+  --accent-gold: #ffb703;
+  --accent-coral: #ff4d6d;
+  --accent-mint: #00e5c3;
+  --paper-cream: #fff6e5;
+
+  /* Motion Tokens (emil-design-eng) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-border-subtle: var(--border-subtle);
+  --color-gold: var(--accent-gold);
+  --color-coral: var(--accent-coral);
+  --color-mint: var(--accent-mint);
+  --color-paper: var(--paper-cream);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+  scrollbar-width: thin;
+  scrollbar-color: #2c3266 #0e1026;
+}
+
+html,
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  overscroll-behavior-y: none;
+}
+
+/* Display typography helper */
+.font-display {
+  font-family: var(--font-display), var(--font-sans), system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Studio Halftone & Spotlight Atmosphere */
+.resenha-backdrop {
+  background-color: #0e1026;
+  background-image:
+    radial-gradient(circle at 14% 10%, rgba(255, 77, 109, 0.18), transparent 42%),
+    radial-gradient(circle at 86% 14%, rgba(255, 183, 3, 0.14), transparent 44%),
+    radial-gradient(circle at 82% 88%, rgba(0, 229, 195, 0.13), transparent 46%),
+    radial-gradient(rgba(255, 246, 229, 0.055) 1.2px, transparent 1.2px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 20px 20px;
+}
+
+.resenha-backdrop-stage {
+  background-color: #0e1026;
+  background-image:
+    radial-gradient(circle at 50% 42%, rgba(255, 183, 3, 0.14), transparent 52%),
+    radial-gradient(circle at 12% 14%, rgba(255, 77, 109, 0.2), transparent 44%),
+    radial-gradient(circle at 88% 84%, rgba(0, 229, 195, 0.16), transparent 48%),
+    radial-gradient(rgba(255, 246, 229, 0.06) 1.5px, transparent 1.5px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 24px 24px;
+}
+
+/* Tactile Party-Box Surfaces & Buttons */
+.box-card {
+  background-color: #171b3a;
+  border: 2px solid #090b1a;
+  box-shadow: 0 0 0 1px rgba(255, 246, 229, 0.09) inset, 4px 4px 0 #090b1a;
+}
+
+.box-paper {
+  background-color: #fff6e5;
+  color: #0e1026;
+  border: 3px solid #090b1a;
+  box-shadow: 6px 6px 0 #ff4d6d;
+}
+
+.box-btn {
+  transition-property: transform, box-shadow, background-color, border-color, color;
+  transition-duration: 140ms;
+  transition-timing-function: var(--ease-out);
+}
+
+.box-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 0 0 0 transparent !important;
+}
+
+.box-btn-subtle {
+  transition-property: transform, background-color, border-color, color;
+  transition-duration: 140ms;
+  transition-timing-function: var(--ease-out);
+}
+
+.box-btn-subtle:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Hover lift gated strictly to fine pointers (emil-design-eng) */
+@media (hover: hover) and (pointer: fine) {
+  .box-hover-lift:hover:not(:disabled) {
+    transform: translate(-1px, -1px);
+  }
+}
+
+/* Accessible Focus Ring (game-ui-ux) */
+:focus-visible {
+  outline: 2px solid #ffb703;
+  outline-offset: 2px;
+}
+
+/* Custom Studio Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0e1026;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2c3266;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ffb703;
+}
+
+/* Safe-area utility */
+.safe-pb {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+.safe-pt {
+  padding-top: max(1rem, env(safe-area-inset-top));
+}
+
+/* Respect Reduced Motion (emil-design-eng) */
+@media (prefers-reduced-motion: reduce) {
+  .box-btn,
+  .box-btn-subtle,
+  .box-hover-lift {
+    transition-duration: 1ms !important;
+  }
+
+  .box-btn:active:not(:disabled),
+  .box-btn-subtle:active:not(:disabled),
+  .box-hover-lift:hover:not(:disabled) {
+    transform: none !important;
+  }
+
+  .motion-sunburst,
+  .motion-ambient {
+    animation: none !important;
+  }
+}

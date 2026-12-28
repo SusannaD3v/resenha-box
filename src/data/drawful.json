@@ -1,0 +1,110 @@
+[
+  {
+    "id": "d-01",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Capivara tomando café expresso"
+  },
+  {
+    "id": "d-02",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pombo assaltando uma padaria"
+  },
+  {
+    "id": "d-03",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Gato trabalhando de home office"
+  },
+  {
+    "id": "d-04",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cachorro caramelo pilotando moto"
+  },
+  {
+    "id": "d-05",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Churrasco pegando fogo na varanda"
+  },
+  {
+    "id": "d-06",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Alienígena pedindo iFood"
+  },
+  {
+    "id": "d-07",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Ressaca destruindo a alma às 10h"
+  },
+  {
+    "id": "d-08",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "{{jogador}} chorando no banheiro da balada"
+  },
+  {
+    "id": "d-09",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Date que deu muito errado"
+  },
+  {
+    "id": "d-10",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Mandando mensagem pro ex bêbado"
+  },
+  {
+    "id": "d-11",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Boleto perseguindo {{jogador}}"
+  },
+  {
+    "id": "d-12",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Open bar acabando meia-noite"
+  },
+  {
+    "id": "d-13",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Caminhada da vergonha domingo de manhã"
+  },
+  {
+    "id": "d-14",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Flagra dos pais no sofá"
+  },
+  {
+    "id": "d-15",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Motel com espelho no teto"
+  },
+  {
+    "id": "d-16",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Beijo triplo fora de controle"
+  },
+  {
+    "id": "d-17",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Nude enviado no grupo errado"
+  },
+  {
+    "id": "d-18",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "{{jogador}} fugindo pela janela de cueca"
+  }
+]

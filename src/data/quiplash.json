@@ -1,0 +1,1382 @@
+[
+  {
+    "id": "q-01",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A desculpa mais esfarrapada para cancelar um rolê 10 minutos antes."
+  },
+  {
+    "id": "q-02",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O nome de um sabor de pizza que deveria dar cadeia."
+  },
+  {
+    "id": "q-03",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Algo que você definitivamente NÃO quer ouvir do motorista de Uber."
+  },
+  {
+    "id": "q-04",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O verdadeiro motivo pelo qual o grupo da família ficou em silêncio."
+  },
+  {
+    "id": "q-05",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um título honesto para o seu histórico de pesquisa às 3 da manhã."
+  },
+  {
+    "id": "q-06",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que realmente passa na cabeça de quem manda áudio de 6 minutos."
+  },
+  {
+    "id": "q-07",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior mensagem que alguém pode mandar pro ex às 4h da manhã."
+  },
+  {
+    "id": "q-08",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que está escrito na bio do Tinder de quem claramente precisa de terapia."
+  },
+  {
+    "id": "q-09",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Uma frase que estraga qualquer primeiro encontro em 3 segundos."
+  },
+  {
+    "id": "q-10",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O sinal definitivo de que a festa saiu do controle."
+  },
+  {
+    "id": "q-11",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A coisa mais cara-de-pau que alguém já fez num open bar."
+  },
+  {
+    "id": "q-12",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O nome perfeito para um drink que faz você perder a dignidade."
+  },
+  {
+    "id": "q-13",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa para gritar no momento errado na cama."
+  },
+  {
+    "id": "q-14",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que ninguém admite, mas todo mundo já fez bêbado."
+  },
+  {
+    "id": "q-15",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um nome suspeito demais para um motel de beira de estrada."
+  },
+  {
+    "id": "q-16",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A justificativa mais absurda para explicar um chupão no pescoço."
+  },
+  {
+    "id": "q-17",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que faria você sair pela janela do banheiro no meio do date."
+  },
+  {
+    "id": "q-18",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A última coisa que você quer encontrar no celular do seu crush."
+  },
+  {
+    "id": "q-19",
+    "category": "o-tema-e-voce",
+    "level": "leve",
+    "prompt": "O superpoder completamente inútil que {{jogador}} com certeza teria."
+  },
+  {
+    "id": "q-20",
+    "category": "o-tema-e-voce",
+    "level": "leve",
+    "prompt": "O título da biografia não autorizada de {{jogador}}."
+  },
+  {
+    "id": "q-21",
+    "category": "o-tema-e-voce",
+    "level": "leve",
+    "prompt": "Por que {{jogador}} seria expulso de um reality show na primeira semana?"
+  },
+  {
+    "id": "q-22",
+    "category": "o-tema-e-voce",
+    "level": "leve",
+    "prompt": "O que {{jogador1}} e {{jogador2}} fariam juntos se ganhassem R$ 1 milhão hoje?"
+  },
+  {
+    "id": "q-23",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "O verdadeiro motivo pelo qual {{jogador}} nunca responde o WhatsApp."
+  },
+  {
+    "id": "q-24",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "O que {{jogador}} diz estar fazendo vs. o que realmente está fazendo sexta à noite."
+  },
+  {
+    "id": "q-25",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "A red flag número 1 que {{jogador}} tenta esconder nos primeiros encontros."
+  },
+  {
+    "id": "q-26",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "Se {{jogador1}} e {{jogador2}} fossem presos juntos, qual teria sido o crime?"
+  },
+  {
+    "id": "q-27",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O segredo mais sujo que {{jogador}} jurava que ninguém da roda sabia."
+  },
+  {
+    "id": "q-28",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O que {{jogador}} faz depois da quarta dose e finge que não lembra no dia seguinte."
+  },
+  {
+    "id": "q-29",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "A frase exata que {{jogador}} usaria para dar em cima de alguém sem vergonha nenhuma."
+  },
+  {
+    "id": "q-30",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O que aconteceria se {{jogador1}} e {{jogador2}} ficassem presos no mesmo quarto de motel?"
+  },
+  {
+    "id": "q-31",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Todo mundo sabe que não há nada melhor pra fazer num domingo de manhã do que ____."
+  },
+  {
+    "id": "q-32",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O verdadeiro motivo pelo qual os dinossauros foram extintos:"
+  },
+  {
+    "id": "q-33",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um nome péssimo para um remédio contra ansiedade:"
+  },
+  {
+    "id": "q-34",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que o seu cachorro realmente pensa quando vê você saindo de casa pra trabalhar:"
+  },
+  {
+    "id": "q-35",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um sabor de miojo edição limitada que a Nissin deveria lançar pros universitários:"
+  },
+  {
+    "id": "q-36",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A primeira coisa que você ouviria se o seu boleto pudesse falar:"
+  },
+  {
+    "id": "q-37",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um novo esporte olímpico feito sob medida pra quem tem 22 anos e dor nas costas:"
+  },
+  {
+    "id": "q-38",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O motivo secreto pelo qual a caixa de som Bluetooth sempre desconecta no melhor refrão:"
+  },
+  {
+    "id": "q-39",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Uma frase motivacional honesta pra colar na parede do banheiro:"
+  },
+  {
+    "id": "q-40",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que acontece de verdade dentro do micro-ondas quando você não tá olhando:"
+  },
+  {
+    "id": "q-41",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O jeito mais rápido de perder R$ 500 sem nem sair da cama:"
+  },
+  {
+    "id": "q-42",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A verdadeira tradução de 'somos uma família aqui na empresa':"
+  },
+  {
+    "id": "q-43",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um sinal claro de que você precisa urgentemente voltar pra terapia:"
+  },
+  {
+    "id": "q-44",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que o estagiário faz quando o chefe sai da sala por 5 minutos:"
+  },
+  {
+    "id": "q-45",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um nome sincero para uma casa de apostas nova:"
+  },
+  {
+    "id": "q-46",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior coisa que o seu gerente do banco poderia te mandar no WhatsApp:"
+  },
+  {
+    "id": "q-47",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que realmente significa quando alguém diz 'tô numa fase mais tranquila agora':"
+  },
+  {
+    "id": "q-48",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um benefício ridículo que empresas colocam na vaga pra disfarçar salário baixo:"
+  },
+  {
+    "id": "q-49",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Como explicar pra sua avó por que você tem 22 anos e R$ 11,40 na conta:"
+  },
+  {
+    "id": "q-50",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O verdadeiro motivo pelo qual o aluguel de um cativeiro custa R$ 2.800:"
+  },
+  {
+    "id": "q-51",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um curso duvidoso que algum influenciador vai vender por R$ 997 ainda este ano:"
+  },
+  {
+    "id": "q-52",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A frase mais mentirosa que sai da boca de quem acabou de receber o salário:"
+  },
+  {
+    "id": "q-53",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que o seu algoritmo do Instagram acha que tá errado com a sua vida:"
+  },
+  {
+    "id": "q-54",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Uma desculpa criativa pra explicar pro RH por que você faltou na segunda pós-carnaval:"
+  },
+  {
+    "id": "q-55",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A única coisa que ainda impede a humanidade de ser substituída por inteligência artificial:"
+  },
+  {
+    "id": "q-56",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O pior tema possível pra um chá revelação:"
+  },
+  {
+    "id": "q-57",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Uma frase que funciona tanto num velório quanto na hora H:"
+  },
+  {
+    "id": "q-58",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que Deus pensou quando viu o brasileiro misturar energético com destilado barato:"
+  },
+  {
+    "id": "q-59",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um motivo absurdamente fútil que justificaria mandar alguém pro inferno:"
+  },
+  {
+    "id": "q-60",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A coisa mais preocupante que um amigo pode dizer às 5h da manhã segurando um cone de trânsito:"
+  },
+  {
+    "id": "q-61",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um nome ótimo pra um bar onde só vai gente emocionalmente instável:"
+  },
+  {
+    "id": "q-62",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O verdadeiro plano da NASA caso descubram vida inteligente fora da Terra:"
+  },
+  {
+    "id": "q-63",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Algo que você definitivamente NÃO deveria colocar no currículo, mas coloca no Tinder:"
+  },
+  {
+    "id": "q-64",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra descobrir sobre o seu date quando já tá sem roupa:"
+  },
+  {
+    "id": "q-65",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que os políticos realmente fazem quando desligam o microfone do plenário:"
+  },
+  {
+    "id": "q-66",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um novo pecado capital que deveria ser atualizado pra Geração Z:"
+  },
+  {
+    "id": "q-67",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior frase pra ler tatuada na lombar de alguém:"
+  },
+  {
+    "id": "q-68",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que realmente acontece com o dinheiro que você jura que ia guardar na poupança:"
+  },
+  {
+    "id": "q-69",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Uma maneira horrível de terminar um namoro de 4 anos:"
+  },
+  {
+    "id": "q-70",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O último pensamento de alguém antes de mandar 'oi sumida' bêbado:"
+  },
+  {
+    "id": "q-71",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que um alienígena relataria pro chefe depois de passar 1 hora num rolê universitário:"
+  },
+  {
+    "id": "q-72",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um nome criativo pra síndrome de quem confere o Serasa chorando:"
+  },
+  {
+    "id": "q-73",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra ouvir da sua mãe quando ela abre a porta do seu quarto sem bater:"
+  },
+  {
+    "id": "q-74",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O verdadeiro motivo pelo qual o aquecimento global tá acelerando:"
+  },
+  {
+    "id": "q-75",
+    "category": "o-tema-e-voce",
+    "level": "leve",
+    "prompt": "A primeira lei completamente sem sentido que {{jogador}} aprovaria se virasse presidente:"
+  },
+  {
+    "id": "q-76",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "O título de uma matéria no G1 envolvendo {{jogador}} e um patinete elétrico:"
+  },
+  {
+    "id": "q-77",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "Por que {{jogador1}} e {{jogador2}} foram expulsos do rodízio japonês?"
+  },
+  {
+    "id": "q-78",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O que o agente da FBI que vigia a câmera do celular de {{jogador}} conta na terapia:"
+  },
+  {
+    "id": "q-79",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O motivo bizarro pelo qual {{jogador}} teve o nome negativado no Serasa:"
+  },
+  {
+    "id": "q-80",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O negócio ilegal em que {{jogador1}} e {{jogador2}} certamente ficariam milionários:"
+  },
+  {
+    "id": "q-81",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A única coisa que faz um jovem de 22 anos acordar antes das 7h num sábado sem reclamar:"
+  },
+  {
+    "id": "q-82",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Se pombos tivessem um grupo de WhatsApp, qual seria a pauta principal?"
+  },
+  {
+    "id": "q-83",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um nome péssimo pra um parque de diversões no interior:"
+  },
+  {
+    "id": "q-84",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que o caixa do supermercado realmente pensa quando você passa 1 energético, 1 miojo e 1 halls:"
+  },
+  {
+    "id": "q-85",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Uma teoria completamente viajada pra explicar pra onde vão as meias que somem na máquina:"
+  },
+  {
+    "id": "q-86",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O melhor jeito de gastar R$ 50 milhões da forma mais burra possível:"
+  },
+  {
+    "id": "q-87",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Qual seria a primeira mensagem se os gatos aprendessem a digitar no celular?"
+  },
+  {
+    "id": "q-88",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um sabor de sorvete artesanal que passou completamente dos limites:"
+  },
+  {
+    "id": "q-89",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que realmente existe no fundo da bolsa de qualquer pessoa que sai pra balada:"
+  },
+  {
+    "id": "q-90",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um título de livro de autoajuda escrito por alguém que claramente desistiu de tudo:"
+  },
+  {
+    "id": "q-91",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Como saber em 10 segundos que a pessoa vai tentar te vender criptomoeda:"
+  },
+  {
+    "id": "q-92",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior coisa pra ouvir na segunda-feira às 8h02 numa reunião de alinhamento:"
+  },
+  {
+    "id": "q-93",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O verdadeiro motivo pelo qual o salário acaba no dia 8:"
+  },
+  {
+    "id": "q-94",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Uma legenda sincera praquela foto fingindo felicidade no escritório:"
+  },
+  {
+    "id": "q-95",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que o seu psicólogo anota no caderno enquanto faz cara de quem tá super interessado:"
+  },
+  {
+    "id": "q-96",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A maneira mais eficiente de arruinar o clima de um churrasco de família:"
+  },
+  {
+    "id": "q-97",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um prêmio Nobel que deveria existir pra quem sobrevive à escala 6x1:"
+  },
+  {
+    "id": "q-98",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que o Tigrinho faz com o dinheiro que a galera perde às 2h da manhã:"
+  },
+  {
+    "id": "q-99",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um sinal claro de que a pessoa virou coach quântico sem volta:"
+  },
+  {
+    "id": "q-100",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A frase mais passivo-agressiva que existe no vocabulário do CLT:"
+  },
+  {
+    "id": "q-101",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que realmente acontece quando você clica em 'concordo com os termos de uso':"
+  },
+  {
+    "id": "q-102",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Uma red flag gigantesca num anúncio de apartamento 'aconchegante e bem localizado':"
+  },
+  {
+    "id": "q-103",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Por que a calvície chega cada vez mais cedo nos jovens de 22 anos?"
+  },
+  {
+    "id": "q-104",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior coisa pra escutar quando você pergunta 'tá tudo bem entre a gente?':"
+  },
+  {
+    "id": "q-105",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um slogan honesto demais para um site de apostas esportivas:"
+  },
+  {
+    "id": "q-106",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra encontrar boiando na piscina de uma festa em república:"
+  },
+  {
+    "id": "q-107",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que o seu anjo da guarda grita quando vê você pedindo a quarta dose de tequila:"
+  },
+  {
+    "id": "q-108",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Uma cláusula bizarra que deveria vir no contrato de ficante premium:"
+  },
+  {
+    "id": "q-109",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O jeito mais humilhante de descobrir que você era o plano B:"
+  },
+  {
+    "id": "q-110",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Se a ressaca de domingo fosse uma pessoa, qual seria a primeira frase dela?"
+  },
+  {
+    "id": "q-111",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um tema péssimo pra um podcast gravado por dois caras de sapatênis:"
+  },
+  {
+    "id": "q-112",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A coisa mais suspeita pra comprar junto numa farmácia 24h às 3h da manhã:"
+  },
+  {
+    "id": "q-113",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que o motorista do Uber da volta às 5h da manhã ouve e finge que é surdo:"
+  },
+  {
+    "id": "q-114",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Uma frase que jamais deveria ser dita durante um exame de próstata:"
+  },
+  {
+    "id": "q-115",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O motivo real pelo qual o Brasil ainda não conquistou o hexa:"
+  },
+  {
+    "id": "q-116",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Algo que parece crime, mas tecnicamente é só vida de jovem adulto sem dinheiro:"
+  },
+  {
+    "id": "q-117",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior mensagem de áudio pra abrir no viva-voz na frente dos seus pais:"
+  },
+  {
+    "id": "q-118",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um novo feriado nacional que o Brasil merece urgentemente:"
+  },
+  {
+    "id": "q-119",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que Jesus pensaria se entrasse num after às 7h da manhã:"
+  },
+  {
+    "id": "q-120",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Uma desculpa horrível pra justificar por que você acordou sem sapato e com um cachorro:"
+  },
+  {
+    "id": "q-121",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que realmente tá escrito nas letras miúdas de qualquer financiamento estudantil:"
+  },
+  {
+    "id": "q-122",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra gritar quando o avião entra em turbulência:"
+  },
+  {
+    "id": "q-123",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um apelido carinhoso que na verdade parece xingamento:"
+  },
+  {
+    "id": "q-124",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O jeito mais rápido de ser expulso de um grupo de condomínio:"
+  },
+  {
+    "id": "q-125",
+    "category": "o-tema-e-voce",
+    "level": "leve",
+    "prompt": "O motivo completamente idiota pelo qual {{jogador}} viraria meme nacional:"
+  },
+  {
+    "id": "q-126",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "O que {{jogador}} colocaria no currículo se fosse 100% honesto(a):"
+  },
+  {
+    "id": "q-127",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "Por que {{jogador1}} e {{jogador2}} não podem mais entrar juntos num open bar?"
+  },
+  {
+    "id": "q-128",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "A última coisa que {{jogador}} digitaria no Google antes de apagar todo o histórico:"
+  },
+  {
+    "id": "q-129",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O que aconteceu no rolê que fez {{jogador1}} bloquear {{jogador2}} por 3 semanas:"
+  },
+  {
+    "id": "q-130",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O nome do golpe financeiro que {{jogador}} aplicaria se virasse influenciador(a):"
+  },
+  {
+    "id": "q-131",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O verdadeiro motivo pelo qual a impressora só trava quando você tá atrasado:"
+  },
+  {
+    "id": "q-132",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um nome péssimo pra uma linha aérea super barata:"
+  },
+  {
+    "id": "q-133",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que os cachorros caramelo discutem nas reuniões secretas de esquina:"
+  },
+  {
+    "id": "q-134",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A primeira coisa que você faria se descobrisse que vive dentro do The Sims:"
+  },
+  {
+    "id": "q-135",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um sabor de pastel de feira que deveria ser proibido pela prefeitura:"
+  },
+  {
+    "id": "q-136",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que realmente passa na cabeça do barbeiro quando ele pergunta 'tá bom assim?' e você odeia:"
+  },
+  {
+    "id": "q-137",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um jeito absurdo de usar um diploma universitário que não serviu pra nada:"
+  },
+  {
+    "id": "q-138",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Se a sua geladeira pudesse te mandar uma notificação no celular, o que ela diria?"
+  },
+  {
+    "id": "q-139",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A pior ideia de presente de amigo secreto de R$ 20:"
+  },
+  {
+    "id": "q-140",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que um viajante do tempo de 1920 acharia mais bizarro numa festa de hoje:"
+  },
+  {
+    "id": "q-141",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A desculpa mais cínica pra não pagar o Pix que você tá devendo há 3 meses:"
+  },
+  {
+    "id": "q-142",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que significa de verdade quando um recrutador diz 'vamos manter seu currículo no nosso banco de talentos':"
+  },
+  {
+    "id": "q-143",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um sintoma claro de burnout que todo jovem finge que é só 'cansaço da semana':"
+  },
+  {
+    "id": "q-144",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Como estragar o clima de um jantar romântico em uma única frase:"
+  },
+  {
+    "id": "q-145",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O verdadeiro motivo pelo qual todo mundo odeia o grupo da firma no WhatsApp:"
+  },
+  {
+    "id": "q-146",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um nome sincero praquela 'consultoria de mindset' que um ex-colega começou a vender:"
+  },
+  {
+    "id": "q-147",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que a fatura do Nubank sussurra no seu ouvido às 3h da manhã:"
+  },
+  {
+    "id": "q-148",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A maior mentira que você conta quando volta de férias pro trabalho:"
+  },
+  {
+    "id": "q-149",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Uma placa de aviso que deveria estar na testa de certas pessoas:"
+  },
+  {
+    "id": "q-150",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que realmente acontece com quem acredita em 'arrasta pra cima e mude de vida':"
+  },
+  {
+    "id": "q-151",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O jeito mais constrangedor de cruzar com o ex na rua:"
+  },
+  {
+    "id": "q-152",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Uma pergunta proibida que toda tia solta no almoço de domingo:"
+  },
+  {
+    "id": "q-153",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que o pessoal da Faria Lima realmente faz quando fala que tá 'fazendo networking':"
+  },
+  {
+    "id": "q-154",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um motivo completamente válido pra silenciar alguém por 1 ano inteiro:"
+  },
+  {
+    "id": "q-155",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra escutar vindo da cabine ao lado no banheiro da balada:"
+  },
+  {
+    "id": "q-156",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Se a sua vida amorosa fosse um aviso de bula de remédio, qual seria o efeito colateral?"
+  },
+  {
+    "id": "q-157",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que realmente se passa na cabeça de quem tatua o nome do namorado com 2 meses de namoro:"
+  },
+  {
+    "id": "q-158",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um tema horrível pra uma festa infantil que claramente foi escolhida pelos pais:"
+  },
+  {
+    "id": "q-159",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior resposta possível quando o padre pergunta se alguém tem algo contra o casamento:"
+  },
+  {
+    "id": "q-160",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que a polícia encontraria se revistasse a mochila de um universitário voltando de festival:"
+  },
+  {
+    "id": "q-161",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um nome genial pra uma clínica de reabilitação de viciados em ex tóxico:"
+  },
+  {
+    "id": "q-162",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A última coisa que você quer ouvir do tatuador no meio da sessão:"
+  },
+  {
+    "id": "q-163",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que um bilionário realmente faz no tempo livre enquanto a gente parcela tênis em 10x:"
+  },
+  {
+    "id": "q-164",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um jeito péssimo de tentar animar um amigo que acabou de levar um chifre:"
+  },
+  {
+    "id": "q-165",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A frase mais perigosa que alguém bêbado pode dizer segurando uma tesoura:"
+  },
+  {
+    "id": "q-166",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O verdadeiro motivo pelo qual os extraterrestres passam reto pela Terra sem pousar:"
+  },
+  {
+    "id": "q-167",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Algo que você definitivamente NÃO deveria fazer enquanto dirige na rodovia:"
+  },
+  {
+    "id": "q-168",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O pior lugar possível pra bateria do celular acabar em 0%:"
+  },
+  {
+    "id": "q-169",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Uma frase que nunca soa inocente se você colocar um ponto de exclamação e uma piscadinha:"
+  },
+  {
+    "id": "q-170",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que a inteligência artificial vai fazer primeiro quando dominar o mundo:"
+  },
+  {
+    "id": "q-171",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um motivo absurdo pelo qual alguém já perdeu o réu primário numa sexta-feira:"
+  },
+  {
+    "id": "q-172",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra descobrir sobre o seu colega de quarto depois de assinar o contrato de 1 ano:"
+  },
+  {
+    "id": "q-173",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que realmente significa quando um brasileiro diz 'a gente vai se falando':"
+  },
+  {
+    "id": "q-174",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um nome péssimo pra um asilo administrado pela Geração Z daqui a 50 anos:"
+  },
+  {
+    "id": "q-175",
+    "category": "o-tema-e-voce",
+    "level": "leve",
+    "prompt": "O produto bizarro que {{jogador}} compraria às 3h da manhã na Shopee:"
+  },
+  {
+    "id": "q-176",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "O que {{jogador}} falaria se tivesse que dar uma palestra no TED Talks sem preparar nada:"
+  },
+  {
+    "id": "q-177",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "O motivo pelo qual {{jogador1}} e {{jogador2}} foram banidos do mesmo grupo de WhatsApp:"
+  },
+  {
+    "id": "q-178",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "A manchete sensacionalista que sairia se {{jogador}} virasse ministro(a) amanhã:"
+  },
+  {
+    "id": "q-179",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O segredo que {{jogador1}} guarda sobre {{jogador2}} e só soltaria por R$ 500 no Pix:"
+  },
+  {
+    "id": "q-180",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O que realmente aconteceu na última vez que {{jogador}} disse 'hoje eu vou voltar cedo':"
+  },
+  {
+    "id": "q-181",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A única coisa capaz de unir duas pessoas desconhecidas na fila do banco:"
+  },
+  {
+    "id": "q-182",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um nome horrível pra um perfume inspirado no transporte público às 18h:"
+  },
+  {
+    "id": "q-183",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que o seu eu de 12 anos acharia mais decepcionante na sua vida hoje:"
+  },
+  {
+    "id": "q-184",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Uma nova disciplina obrigatória que o MEC deveria colocar no Ensino Médio:"
+  },
+  {
+    "id": "q-185",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O motivo secreto pelo qual o fone de ouvido sempre dá nó dentro do bolso:"
+  },
+  {
+    "id": "q-186",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Se a sua coluna lombar pudesse te processar, qual seria a indenização?"
+  },
+  {
+    "id": "q-187",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um sabor de energético proibido que deixaria qualquer um vendo cores:"
+  },
+  {
+    "id": "q-188",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que realmente acontece nos bastidores de um grupo de pagode no intervalo do show:"
+  },
+  {
+    "id": "q-189",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A melhor forma de provar que você já virou adulto sem mostrar o RG:"
+  },
+  {
+    "id": "q-190",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um título de documentário da Netflix sobre a sua conta bancária no fim do mês:"
+  },
+  {
+    "id": "q-191",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior coisa pra ouvir quando você passa o cartão no débito na frente do crush:"
+  },
+  {
+    "id": "q-192",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que significa de verdade quando um amigo diz 'vamos só dar uma passadinha lá':"
+  },
+  {
+    "id": "q-193",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um motivo hilário pra ser demitido ainda no período de experiência:"
+  },
+  {
+    "id": "q-194",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Como diferenciar um milionário de um golpista no Instagram em 5 segundos:"
+  },
+  {
+    "id": "q-195",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior frase motivacional que um chefe pode soltar depois de negar aumento:"
+  },
+  {
+    "id": "q-196",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que a sua mãe realmente pensa quando você diz que vai dormir na casa de 'um amigo':"
+  },
+  {
+    "id": "q-197",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um sinal claro de que a festa virou furada nos primeiros 3 minutos:"
+  },
+  {
+    "id": "q-198",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O verdadeiro motivo pelo qual ninguém nunca ganha a Mega da Virada na sua roda:"
+  },
+  {
+    "id": "q-199",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Uma legenda honesta demais pra foto no espelho da academia:"
+  },
+  {
+    "id": "q-200",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que o entregador do iFood pensa quando vê o mesmo endereço 4 vezes no fim de semana:"
+  },
+  {
+    "id": "q-201",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior coisa pra falar numa entrevista de emprego quando perguntam 'qual seu maior defeito?':"
+  },
+  {
+    "id": "q-202",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um nome perfeito pra um aplicativo que avisa quando você tá fazendo papel de trouxa:"
+  },
+  {
+    "id": "q-203",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que realmente acontece com quem fala 'esse ano eu foco em mim':"
+  },
+  {
+    "id": "q-204",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A desculpa mais absurda pra explicar por que você não foi votar no domingo:"
+  },
+  {
+    "id": "q-205",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra descobrir no meio de um exame de DNA ao vivo na TV:"
+  },
+  {
+    "id": "q-206",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um nome excelente pra uma facção criminosa formada só por universitários sem dinheiro:"
+  },
+  {
+    "id": "q-207",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que Satanás faz no inferno pra torturar quem manda áudio de 8 minutos:"
+  },
+  {
+    "id": "q-208",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior frase pra ler no laudo do seu exame médico:"
+  },
+  {
+    "id": "q-209",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que realmente acontece no quarto dos fundos de uma festa de república:"
+  },
+  {
+    "id": "q-210",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um motivo inaceitável pra chamar o SAMU num domingo à tarde:"
+  },
+  {
+    "id": "q-211",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A frase mais constrangedora pra soltar quando o microfone da reunião ficou aberto sem você saber:"
+  },
+  {
+    "id": "q-212",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que o pessoal do INSS realmente faz enquanto você tenta se aposentar:"
+  },
+  {
+    "id": "q-213",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um item proibido que todo brasileiro levaria se fosse colonizar Marte:"
+  },
+  {
+    "id": "q-214",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra ouvir do seu advogado 5 minutos antes da audiência:"
+  },
+  {
+    "id": "q-215",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um nome suspeito pra um curso online que promete te deixar rico dormindo:"
+  },
+  {
+    "id": "q-216",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que a sua versão de 80 anos vai xingar você de hoje por ter feito:"
+  },
+  {
+    "id": "q-217",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior ideia de tatuagem pra fazer bêbado às 3h da manhã no Carnaval:"
+  },
+  {
+    "id": "q-218",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Uma frase que funciona tanto pra uma dieta quanto pra um sequestro:"
+  },
+  {
+    "id": "q-219",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O verdadeiro motivo pelo qual o Brasil não precisa de terapia e sim de ____:"
+  },
+  {
+    "id": "q-220",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A coisa mais bizarra que você já viu acontecer dentro de um ônibus noturno:"
+  },
+  {
+    "id": "q-221",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que você jamais deveria confessar num confessionário nem se o padre for surdo:"
+  },
+  {
+    "id": "q-222",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um slogan brutalmente honesto pro transporte público da sua cidade:"
+  },
+  {
+    "id": "q-223",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa que pode cair do seu bolso durante uma revista da polícia:"
+  },
+  {
+    "id": "q-224",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O último pensamento de quem misturou cerveja, gin, catuaba e jurupinga na mesma noite:"
+  },
+  {
+    "id": "q-225",
+    "category": "o-tema-e-voce",
+    "level": "leve",
+    "prompt": "O nome do bar que {{jogador1}} e {{jogador2}} abririam juntos se largassem tudo hoje:"
+  },
+  {
+    "id": "q-226",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "O motivo ridículo pelo qual {{jogador}} levou 1 estrela no Uber:"
+  },
+  {
+    "id": "q-227",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "O que {{jogador}} realmente faz no banheiro quando leva o celular por 40 minutos:"
+  },
+  {
+    "id": "q-228",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "A coisa mais cara-de-pau que {{jogador}} já fez quando achou que ninguém tava olhando:"
+  },
+  {
+    "id": "q-229",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O motivo pelo qual {{jogador1}} e {{jogador2}} acabaram no mesmo grupo de apoio:"
+  },
+  {
+    "id": "q-230",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O epitáfio honesto demais que os amigos colocariam na lápide de {{jogador}}:"
+  }
+]
