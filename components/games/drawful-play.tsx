@@ -211,7 +211,7 @@ export function DrawfulPlay({ room, player, dispatch }: Props) {
     const myDrawing = dr.drawings.find((d) => d.artistId === player.id);
 
     return (
-      <div className="flex flex-col gap-3.5 pb-20">
+      <div className="flex flex-col gap-2.5 pb-4">
         <FibbageTimerBar
           phaseEndsAt={dr.phaseEndsAt}
           phaseDurationSec={dr.phaseDurationSec}
@@ -231,15 +231,15 @@ export function DrawfulPlay({ room, player, dispatch }: Props) {
         />
 
         {myDrawing && !myDrawing.imageDataUrl ? (
-          <div className="flex flex-col gap-3">
+          <div className="flex flex-col gap-2.5">
             <div
-              className="box-paper rounded-2xl px-4 py-3"
-              style={{ boxShadow: "5px 5px 0 #00e5c3" }}
+              className="box-paper rounded-2xl px-3.5 py-2.5"
+              style={{ boxShadow: "4px 4px 0 #00e5c3" }}
             >
-              <span className="inline-block rounded-md border-2 border-[#090b1a] bg-[#00e5c3] px-2 py-0.5 text-[11px] font-extrabold text-[#0e1026]">
+              <span className="inline-block rounded-md border-2 border-[#090b1a] bg-[#00e5c3] px-2 py-0.5 text-[10px] font-extrabold text-[#0e1026]">
                 Seu prompt secreto
               </span>
-              <p className="mt-1.5 font-display text-lg font-extrabold leading-snug text-[#0e1026]">
+              <p className="mt-1 font-display text-base font-extrabold leading-snug text-[#0e1026]">
                 {myDrawing.realPrompt}
               </p>
             </div>

@@ -12,6 +12,7 @@ import {
   Sparkles,
   Tv,
 } from "lucide-react";
+import { ENABLE_LOCAL_TEST_UI } from "@/lib/dev-flags";
 import {
   normalizeQuiplashText,
   QUIPLASH_ANSWER_DURATION_SEC,
@@ -301,7 +302,7 @@ export function QuiplashPlay({ room, player, dispatch }: Props) {
               <p className="font-display text-xl font-extrabold text-[#fff6e5]">
                 Respostas enviadas!
               </p>
-              {hasBots && (
+              {ENABLE_LOCAL_TEST_UI && hasBots && (
                 <button
                   type="button"
                   onClick={() => dispatch({ type: "bots:simulate" })}
@@ -701,7 +702,7 @@ export function QuiplashPlay({ room, player, dispatch }: Props) {
           <FibbageReactionBar roomCode={room.code} player={player} />
         )}
 
-        {q.phase === "voting" && hasBots && (
+        {ENABLE_LOCAL_TEST_UI && q.phase === "voting" && hasBots && (
           <button
             type="button"
             onClick={() => dispatch({ type: "bots:simulate" })}

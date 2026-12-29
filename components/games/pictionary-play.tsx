@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { ArrowRight, Clock, RotateCcw, Send, Trophy } from "lucide-react";
+import { ENABLE_LOCAL_TEST_UI } from "@/lib/dev-flags";
 import type { GameAction } from "@/lib/room-store";
 import { returnToLobby, startGame } from "@/lib/room-store";
 import type { PictionaryDifficulty, Player, RoomState } from "@/lib/types";
@@ -115,7 +116,7 @@ export function PictionaryPlay({ room, player, dispatch }: Props) {
             <p className="text-xs font-medium text-[#fff6e5]/65">
               Prepare os dedos: apenas quem acertar primeiro pontua!
             </p>
-            {drawer?.isBot && (
+            {ENABLE_LOCAL_TEST_UI && drawer?.isBot && (
               <button
                 type="button"
                 onClick={() => dispatch({ type: "bots:simulate" })}

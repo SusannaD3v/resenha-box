@@ -116,11 +116,17 @@ export function DrawingCanvas({
 
   const isDrawful = mode === "drawful";
   const canvasWidth = isDrawful ? 560 : 480;
-  const canvasHeight = isDrawful ? 640 : 360;
+  const canvasHeight = isDrawful ? 448 : 360;
 
   return (
-    <div className="flex flex-col gap-3">
-      <div className="relative overflow-hidden rounded-2xl border-[3px] border-[#090b1a] bg-[#0c0f24] shadow-[4px_4px_0_#090b1a]">
+    <div className="flex flex-col gap-2.5">
+      <div
+        className={`relative mx-auto w-full overflow-hidden rounded-2xl border-[3px] border-[#090b1a] bg-[#0c0f24] shadow-[4px_4px_0_#090b1a] ${
+          isDrawful
+            ? "max-w-[calc(42dvh*1.25)]"
+            : "max-w-[calc(38dvh*1.333)]"
+        }`}
+      >
         <canvas
           ref={canvasRef}
           width={canvasWidth}
@@ -130,18 +136,18 @@ export function DrawingCanvas({
           onPointerUp={handlePointerUp}
           onPointerCancel={handlePointerUp}
           className={`w-full touch-none cursor-crosshair block ${
-            isDrawful ? "aspect-[7/8] min-h-[50dvh]" : "aspect-[4/3]"
+            isDrawful ? "aspect-[5/4]" : "aspect-[4/3]"
           }`}
         />
         {mode === "drawful" && (
-          <span className="pointer-events-none absolute top-2.5 right-2.5 rounded-lg border-2 border-[#090b1a] bg-[#171b3a]/90 px-2.5 py-0.5 text-[11px] font-bold text-[#fff6e5]/80 shadow-[2px_2px_0_#090b1a]">
+          <span className="pointer-events-none absolute top-2 right-2 rounded-lg border-2 border-[#090b1a] bg-[#171b3a]/90 px-2 py-0.5 text-[10px] font-bold text-[#fff6e5]/80 shadow-[2px_2px_0_#090b1a]">
             Sem borracha
           </span>
         )}
       </div>
 
       <div className="flex items-center justify-between gap-2">
-        <div className="flex items-center gap-2.5">
+        <div className="flex items-center gap-2">
           {CHAOTIC_PALETTE.map((swatch) => {
             const active = color === swatch.hex;
             return (
@@ -151,7 +157,7 @@ export function DrawingCanvas({
                 onClick={() => setColor(swatch.hex)}
                 aria-label={`Cor ${swatch.label}`}
                 aria-pressed={active}
-                className={`box-btn-subtle h-9 w-9 rounded-full border-2 border-[#090b1a] ${
+                className={`box-btn-subtle h-8 w-8 rounded-full border-2 border-[#090b1a] ${
                   active
                     ? "scale-110 ring-2 ring-[#ffb703] ring-offset-2 ring-offset-[#171b3a]"
                     : "opacity-80 hover:opacity-100"
@@ -166,7 +172,7 @@ export function DrawingCanvas({
           <button
             type="button"
             onClick={handleClear}
-            className="box-btn inline-flex items-center gap-1.5 rounded-xl border-2 border-[#090b1a] bg-[#212650] px-3 py-2 text-xs font-bold text-[#fff6e5] shadow-[3px_3px_0_#090b1a]"
+            className="box-btn inline-flex items-center gap-1.5 rounded-xl border-2 border-[#090b1a] bg-[#212650] px-3 py-1.5 text-xs font-bold text-[#fff6e5] shadow-[3px_3px_0_#090b1a]"
           >
             <RotateCcw className="h-3.5 w-3.5" />
             Limpar
@@ -179,7 +185,7 @@ export function DrawingCanvas({
           type="button"
           disabled={disabled || !hasStrokes}
           onClick={handleSubmit}
-          className="box-btn box-hover-lift mt-1 flex w-full min-h-14 items-center justify-center gap-2 rounded-2xl border-[3px] border-[#090b1a] bg-[#ffb703] px-5 py-3.5 font-display text-base font-extrabold text-[#0e1026] shadow-[5px_5px_0_#ff4d6d] disabled:opacity-40"
+          className="box-btn box-hover-lift flex w-full min-h-12 items-center justify-center gap-2 rounded-2xl border-[3px] border-[#090b1a] bg-[#ffb703] px-5 py-2.5 font-display text-base font-extrabold text-[#0e1026] shadow-[5px_5px_0_#ff4d6d] disabled:opacity-40"
         >
           <Send className="h-4 w-4 stroke-[2.6]" />
           {submitLabel}
