@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { ArrowLeft, ChevronRight, FlaskConical, Minus, Plus } from "lucide-react";
+import { ArrowLeft, ChevronRight, Code2, Minus, Plus } from "lucide-react";
 import { createRoom } from "@/lib/room-store";
 import {
   AVATAR_OPTIONS,
@@ -313,7 +313,7 @@ export function RoomSetupView() {
               </span>
             </button>
 
-            {/* Modo Teste */}
+            {/* Modo Dev */}
             <button
               type="button"
               role="switch"
@@ -322,13 +322,13 @@ export function RoomSetupView() {
               className="box-btn-subtle flex items-center justify-between rounded-xl border-2 border-[#090b1a] bg-[#0e1026] ring-1 ring-[#fff6e5]/12 px-4 py-3.5 text-left"
             >
               <div className="flex items-center gap-2.5">
-                <FlaskConical
+                <Code2
                   className={`h-5 w-5 transition-colors duration-150 ${
                     testMode ? "text-[#00e5c3]" : "text-[#fff6e5]/45"
                   }`}
                 />
                 <span className="text-sm font-bold text-[#fff6e5]">
-                  Modo Teste
+                  Modo Dev
                 </span>
               </div>
               <span
