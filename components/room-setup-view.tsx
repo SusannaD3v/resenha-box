@@ -2,8 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { ArrowLeft, ChevronRight, Minus, Plus } from "lucide-react";
-import { ENABLE_LOCAL_TEST_UI } from "@/lib/dev-flags";
+import { ArrowLeft, ChevronRight, FlaskConical, Minus, Plus } from "lucide-react";
 import { createRoom } from "@/lib/room-store";
 import {
   AVATAR_OPTIONS,
@@ -43,9 +42,17 @@ export function RoomSetupView() {
   const [displayMode, setDisplayMode] = useState<DisplayMode>("mobile-only");
   const [fibbageTruthSec, setFibbageTruthSec] = useState(65);
   const [fibbageBluffSec, setFibbageBluffSec] = useState(45);
-  const [seedMockBots, setSeedMockBots] = useState(ENABLE_LOCAL_TEST_UI);
+  const [testMode, setTestMode] = useState(false);
 
   const selectedGame = GAME_META[gameId];
+
+  const handleToggleTestMode = () => {
+    setTestMode((prev) => {
+      const next = !prev;
+      setRounds((r) => (next ? 1 : Math.max(2, r)));
+      return next;
+    });
+  };
 
   const handleSelectGame = (id: GameId) => {
     setGameId(id);
@@ -60,10 +67,11 @@ export function RoomSetupView() {
     const { room } = createRoom({
       hostName,
       hostAvatar,
-      seedMockBots,
+      seedMockBots: testMode,
+      seedBotCount: testMode ? 9 : undefined,
       config: {
         gameId,
-        rounds: Math.max(2, rounds),
+        rounds: testMode ? 1 : Math.max(2, rounds),
         intensity,
         category: selectedGame.supportsCategory ? category : "classico",
         drinkMode,
@@ -144,20 +152,21 @@ export function RoomSetupView() {
                 <button
                   type="button"
                   onClick={() => setRounds((r) => Math.max(2, r - 1))}
-                  disabled={rounds <= 2}
+                  disabled={testMode || rounds <= 2}
                   aria-label="Diminuir rodadas"
                   className="box-btn flex h-11 w-11 items-center justify-center rounded-xl border-2 border-[#090b1a] bg-[#0e1026] text-[#fff6e5] shadow-[3px_3px_0_#090b1a] disabled:opacity-35"
                 >
                   <Minus className="h-4 w-4" />
                 </button>
                 <span className="w-10 text-center font-mono tabular-nums text-2xl font-extrabold text-[#ffb703]">
-                  {rounds}
+                  {testMode ? 1 : rounds}
                 </span>
                 <button
                   type="button"
                   onClick={() => setRounds((r) => Math.min(10, r + 1))}
+                  disabled={testMode || rounds >= 10}
                   aria-label="Aumentar rodadas"
-                  className="box-btn flex h-11 w-11 items-center justify-center rounded-xl border-2 border-[#090b1a] bg-[#0e1026] text-[#fff6e5] shadow-[3px_3px_0_#090b1a]"
+                  className="box-btn flex h-11 w-11 items-center justify-center rounded-xl border-2 border-[#090b1a] bg-[#0e1026] text-[#fff6e5] shadow-[3px_3px_0_#090b1a] disabled:opacity-35"
                 >
                   <Plus className="h-4 w-4" />
                 </button>
@@ -297,6 +306,37 @@ export function RoomSetupView() {
                 />
               </span>
             </button>
+
+            {/* Modo Teste */}
+            <button
+              type="button"
+              role="switch"
+              aria-checked={testMode}
+              onClick={handleToggleTestMode}
+              className="box-btn-subtle flex items-center justify-between rounded-xl border-2 border-[#090b1a] bg-[#0e1026] ring-1 ring-[#fff6e5]/12 px-4 py-3.5 text-left"
+            >
+              <div className="flex items-center gap-2.5">
+                <FlaskConical
+                  className={`h-5 w-5 transition-colors duration-150 ${
+                    testMode ? "text-[#00e5c3]" : "text-[#fff6e5]/45"
+                  }`}
+                />
+                <span className="text-sm font-bold text-[#fff6e5]">
+                  Modo Teste
+                </span>
+              </div>
+              <span
+                className={`h-6 w-11 rounded-full p-0.5 transition-colors duration-150 ${
+                  testMode ? "bg-[#00e5c3]" : "bg-[#2c3266]"
+                }`}
+              >
+                <span
+                  className={`block h-5 w-5 rounded-full bg-[#fff6e5] transition-transform duration-150 ease-[var(--ease-out)] ${
+                    testMode ? "translate-x-5" : "translate-x-0"
+                  }`}
+                />
+              </span>
+            </button>
           </section>
 
           {/* Seu nome + Avatar */}
@@ -341,29 +381,6 @@ export function RoomSetupView() {
                 ))}
               </div>
             </div>
-
-            {ENABLE_LOCAL_TEST_UI && (
-            <button
-              type="button"
-              role="switch"
-              aria-checked={seedMockBots}
-              onClick={() => setSeedMockBots((v) => !v)}
-              className="flex items-center justify-between pt-1 text-xs font-semibold text-[#fff6e5]/65"
-            >
-              <span>Iniciar com bots (teste local)</span>
-              <span
-                className={`h-5 w-9 rounded-full p-0.5 transition-colors duration-150 ${
-                  seedMockBots ? "bg-[#ffb703]" : "bg-[#2c3266]"
-                }`}
-              >
-                <span
-                  className={`block h-4 w-4 rounded-full bg-[#fff6e5] transition-transform duration-150 ease-[var(--ease-out)] ${
-                    seedMockBots ? "translate-x-4" : "translate-x-0"
-                  }`}
-                />
-              </span>
-            </button>
-            )}
           </section>
 
           <button

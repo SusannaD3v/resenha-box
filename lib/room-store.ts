@@ -66,6 +66,8 @@ const MOCK_BOT_ROSTER: Array<{ name: string; avatar: AvatarId }> = [
   { name: "Duda", avatar: "caveira-oculos" },
   { name: "Caio", avatar: "bola-8" },
   { name: "Vini", avatar: "pica-pau" },
+  { name: "Mari", avatar: "sonic" },
+  { name: "Téo", avatar: "alien" },
 ];
 
 type RoomListener = (state: RoomState | null) => void;

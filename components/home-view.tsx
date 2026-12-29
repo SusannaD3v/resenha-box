@@ -263,7 +263,7 @@ export function HomeView() {
                 disabled={joining}
                 className="box-btn box-hover-lift flex-1 flex min-h-13 items-center justify-center gap-2 rounded-2xl border-[3px] border-[#090b1a] bg-[#ffb703] px-4 py-3 font-display text-base font-extrabold text-[#0e1026] shadow-[4px_4px_0_#ff4d6d] disabled:opacity-50"
               >
-                {joining ? "Entrando..." : "Entrar no Controle"}
+                {joining ? "Entrando..." : "Entrar"}
                 <ArrowRight className="h-4 w-4 stroke-[2.6]" />
               </button>
               <button
