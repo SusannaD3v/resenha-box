@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ENABLE_LOCAL_TEST_UI } from "@/lib/dev-flags";
 import { useRoom } from "@/hooks/use-room";
 import { joinRoomAsync, pickAvailableAvatar } from "@/lib/room-store";
 import { configureAudioChannel } from "@/lib/sound-fx";
@@ -407,7 +408,7 @@ export function PlayerController({ code }: { code: string }) {
             room={room}
             player={activePlayer}
             dispatch={dispatch}
-            onSwitchPlayer={setActivePlayerId}
+            onSwitchPlayer={ENABLE_LOCAL_TEST_UI ? setActivePlayerId : undefined}
           />
         ) : room.config.gameId === "drawful" ? (
           <DrawfulPlay room={room} player={activePlayer} dispatch={dispatch} />
@@ -420,7 +421,7 @@ export function PlayerController({ code }: { code: string }) {
         )}
       </div>
 
-      {activePlayerId && (
+      {ENABLE_LOCAL_TEST_UI && activePlayerId && (
         <DevSimulatorBar
           roomCode={room.code}
           players={room.players}

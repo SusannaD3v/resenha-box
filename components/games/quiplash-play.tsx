@@ -463,46 +463,7 @@ export function QuiplashPlay({ room, player, dispatch }: Props) {
       );
     }
 
-    // Duelists never see voting options on their phone
-    if (q.phase === "voting" && isDuelist) {
-      return (
-        <div className="flex flex-col gap-4 pb-20">
-          {!isTvMode && <FibbageReactionOverlay roomCode={room.code} />}
-          {!isTvMode && <FibbageAudioUnlockBanner compact />}
-
-          <FibbageTimerBar
-            phaseEndsAt={q.timerEndsAt ?? null}
-            phaseDurationSec={q.timerDurationSec ?? QUIPLASH_VOTE_DURATION_SEC}
-            onExpire={handleVotingTimeout}
-            label={`VOTAÇÃO (${votedCount}/${eligibleVoters})`}
-          />
-
-          <div className="box-card rounded-2xl p-6 text-center flex flex-col items-center gap-2.5 shadow-[5px_5px_0_#ffb703]">
-            <Sparkles className="h-9 w-9 text-[#ffb703]" />
-            <p className="font-display text-xl font-extrabold text-[#fff6e5]">
-              Você está neste duelo!
-            </p>
-            <p className="text-sm font-medium text-[#fff6e5]/70">
-              {isTvMode
-                ? "Olhe pra TV e torça pelos votos."
-                : "Torça pelos votos da mesa!"}
-            </p>
-          </div>
-
-          <FibbageReactionBar roomCode={room.code} player={player} />
-
-          {hasBots && (
-            <button
-              type="button"
-              onClick={() => dispatch({ type: "bots:simulate" })}
-              className="box-btn rounded-xl border-2 border-[#090b1a] bg-[#212650] py-3 text-xs font-extrabold text-[#ffb703] shadow-[3px_3px_0_#090b1a]"
-            >
-              Simular votos dos bots
-            </button>
-          )}
-        </div>
-      );
-    }
+    const canVote = q.phase === "voting" && !isDuelist && !myVote;
 
     return (
       <div className="flex flex-col gap-4 pb-20">
@@ -532,6 +493,13 @@ export function QuiplashPlay({ room, player, dispatch }: Props) {
             {duel.prompt}
           </p>
         </div>
+
+        {q.phase === "voting" && isDuelist && (
+          <div className="flex items-center justify-center gap-2 rounded-2xl border-2 border-[#090b1a] bg-[#ffb703] px-4 py-2.5 text-center text-xs font-black uppercase tracking-wider text-[#0e1026] shadow-[4px_4px_0_#090b1a]">
+            <Sparkles className="h-4 w-4 shrink-0" />
+            <span>Você está neste duelo — torça pelos votos!</span>
+          </div>
+        )}
 
         <AnimatePresence mode="popLayout">
           {(["A", "B"] as const).map((side) => {
@@ -624,15 +592,14 @@ export function QuiplashPlay({ room, player, dispatch }: Props) {
                 key={side}
                 layout
                 type="button"
-                disabled={
-                  q.phase === "duel-reveal" || isDuelist || Boolean(myVote)
-                }
+                disabled={!canVote}
                 animate={{ opacity: 1, x: 0, scale: 1, rotate: 0 }}
                 exit={{ opacity: 0, scale: 0.35 }}
                 transition={{
                   layout: { type: "spring", stiffness: 280, damping: 24 },
                 }}
                 onClick={() => {
+                  if (!canVote) return;
                   playPop();
                   dispatch({
                     type: "quiplash:vote",
@@ -645,7 +612,9 @@ export function QuiplashPlay({ room, player, dispatch }: Props) {
                     ? "bg-[#ffb703] text-[#0e1026] shadow-[4px_4px_0_#ff4d6d]"
                     : q.phase === "duel-reveal" && isUnanimous
                       ? "bg-gradient-to-br from-[#2a1746] to-[#171b3a] border-[#ffb703] text-[#fff6e5] shadow-[0_0_24px_rgba(255,183,3,0.35),4px_4px_0_#ff4d6d]"
-                      : "bg-[#171b3a] text-[#fff6e5] shadow-[4px_4px_0_#090b1a] hover:border-[#ffb703]"
+                      : canVote
+                        ? "bg-[#171b3a] text-[#fff6e5] shadow-[4px_4px_0_#090b1a] hover:border-[#ffb703]"
+                        : "bg-[#171b3a] text-[#fff6e5] shadow-[4px_4px_0_#090b1a]"
                 } disabled:cursor-default`}
               >
                 <p className="font-display text-lg font-extrabold leading-snug [overflow-wrap:anywhere]">
@@ -718,7 +687,7 @@ export function QuiplashPlay({ room, player, dispatch }: Props) {
         </AnimatePresence>
 
         {(q.phase === "duel-reveal" ||
-          (q.phase === "voting" && Boolean(myVote))) && (
+          (q.phase === "voting" && (isDuelist || Boolean(myVote)))) && (
           <FibbageReactionBar roomCode={room.code} player={player} />
         )}
 

@@ -125,6 +125,38 @@ export const INTENSITY_META: Record<
   },
 };
 
+export function mergesSpicyIntensity(gameId: GameId): boolean {
+  return gameId === "quiplash" || gameId === "fibbage";
+}
+
+export function getIntensityOptions(
+  gameId: GameId
+): { value: IntensityLevel; label: string }[] {
+  if (mergesSpicyIntensity(gameId)) {
+    return [
+      { value: "leve", label: INTENSITY_META.leve.label },
+      { value: "acido", label: "Ácido / Sem Filtro (+18)" },
+    ];
+  }
+  return (Object.keys(INTENSITY_META) as IntensityLevel[]).map((lvl) => ({
+    value: lvl,
+    label: INTENSITY_META[lvl].label,
+  }));
+}
+
+export function getIntensityLabel(
+  gameId: GameId,
+  intensity: IntensityLevel
+): string {
+  if (
+    mergesSpicyIntensity(gameId) &&
+    (intensity === "acido" || intensity === "sem-filtro")
+  ) {
+    return "Ácido / Sem Filtro (+18)";
+  }
+  return INTENSITY_META[intensity].label;
+}
+
 export const CATEGORY_META: Record<
   GameCategory,
   { label: string; description: string }

@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { Clock, Crown, Tv } from "lucide-react";
 import { useRoom } from "@/hooks/use-room";
 import { configureAudioChannel } from "@/lib/sound-fx";
-import { GAME_META, INTENSITY_META } from "@/lib/types";
+import { GAME_META, getIntensityLabel } from "@/lib/types";
 import { AvatarBadge } from "./avatar-badge";
 import { FibbageStageBackdrop } from "./games/fibbage/fibbage-shell";
 import { FibbageStageTV } from "./games/fibbage/fibbage-stage-tv";
@@ -98,7 +98,9 @@ export function StageView({ code }: { code: string }) {
                 {gameMeta.name}
               </h1>
               <div className="flex items-center gap-3 text-sm font-bold text-[#fff6e5]/70">
-                <span>{INTENSITY_META[room.config.intensity].label}</span>
+                <span>
+                  {getIntensityLabel(room.config.gameId, room.config.intensity)}
+                </span>
                 <span>•</span>
                 <span className="tabular-nums">
                   Rodada {room.currentRound} / {room.config.rounds}

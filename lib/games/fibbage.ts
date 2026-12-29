@@ -142,7 +142,9 @@ function startSecretSetupBatch(room: RoomState, startRound: number): RoomState {
       item.secretQuestion &&
       item.stagePrompt
   );
-  const pool = filterByIntensity(personalDeck, room.config.intensity);
+  const pool = filterByIntensity(personalDeck, room.config.intensity, {
+    mergeSpicy: true,
+  });
   const orderedPlayers = [
     ...room.players.filter((p) => p.isBot),
     ...room.players.filter((p) => !p.isBot),
@@ -295,7 +297,9 @@ export function startFibbageTurn(room: RoomState, turnIndex: number): RoomState 
   const classicDeck = DECK.filter(
     (item) => item.category === "classico" && item.prompt && item.answer
   );
-  const pool = filterByIntensity(classicDeck, room.config.intensity);
+  const pool = filterByIntensity(classicDeck, room.config.intensity, {
+    mergeSpicy: true,
+  });
   const { picked, nextUsedIds } = pickUnusedItems(pool, 1, room.usedPromptIds);
   const chosen = picked[0];
 

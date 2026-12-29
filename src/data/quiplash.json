@@ -1378,5 +1378,1385 @@
     "category": "o-tema-e-voce",
     "level": "sem-filtro",
     "prompt": "O epitáfio honesto demais que os amigos colocariam na lápide de {{jogador}}:"
+  },
+  {
+    "id": "q-231",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A pior coisa pra esquecer em casa quando você já chegou na praia:"
+  },
+  {
+    "id": "q-232",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que o seu celular diria se pudesse reclamar de você:"
+  },
+  {
+    "id": "q-233",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um nome péssimo para uma padaria de bairro:"
+  },
+  {
+    "id": "q-234",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O verdadeiro motivo pelo qual o pão cai sempre com a manteiga pra baixo:"
+  },
+  {
+    "id": "q-235",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Algo que parece fácil nos vídeos do TikTok, mas dá tudo errado em casa:"
+  },
+  {
+    "id": "q-236",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que os mosquitos conversam antes de escolher quem vão picar:"
+  },
+  {
+    "id": "q-237",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A pior coisa que pode acontecer no meio de um corte de cabelo:"
+  },
+  {
+    "id": "q-238",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um sabor de salgadinho que ninguém pediu, mas o brasileiro comeria:"
+  },
+  {
+    "id": "q-239",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que realmente existe dentro daquela gaveta bagunçada da cozinha:"
+  },
+  {
+    "id": "q-240",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Uma desculpa boa pra não emprestar dinheiro pro seu primo:"
+  },
+  {
+    "id": "q-241",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que o cachorro pensa quando você finge que jogou a bolinha:"
+  },
+  {
+    "id": "q-242",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um nome terrível para um restaurante chique:"
+  },
+  {
+    "id": "q-243",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A primeira regra de sobrevivência num almoço de domingo na casa da vó:"
+  },
+  {
+    "id": "q-244",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Algo que todo mundo faz quando acha que está sozinho no elevador:"
+  },
+  {
+    "id": "q-245",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O pior lugar possível pra dar vontade de ir ao banheiro:"
+  },
+  {
+    "id": "q-246",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Se o seu despertador tivesse voz humana, o que ele gritaria às 7h:"
+  },
+  {
+    "id": "q-247",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um superpoder bem bobo que ajudaria muito na hora do trânsito:"
+  },
+  {
+    "id": "q-248",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que o pessoal do açougue pensa quando você pede 100 reais de carne no cartão:"
+  },
+  {
+    "id": "q-249",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A pior coisa pra responder quando o garçom diz 'bom apetite':"
+  },
+  {
+    "id": "q-250",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um motivo bem tosco pra começar uma briga no UNO:"
+  },
+  {
+    "id": "q-251",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que você encontra se procurar embaixo do sofá agora:"
+  },
+  {
+    "id": "q-252",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um nome engraçado para um cachorro que parece bravo mas é medroso:"
+  },
+  {
+    "id": "q-253",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A única coisa que faz um brasileiro correr mais rápido que um atleta:"
+  },
+  {
+    "id": "q-254",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que o espelho do banheiro pensa quando você acorda:"
+  },
+  {
+    "id": "q-255",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Uma regra nova que deveria existir no cinema:"
+  },
+  {
+    "id": "q-256",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O pior jeito de tentar parecer rico sem ter dinheiro:"
+  },
+  {
+    "id": "q-257",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Se a chuva pudesse escolher, quem ela molharia primeiro:"
+  },
+  {
+    "id": "q-258",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um motivo ridículo pra devolver uma compra da internet:"
+  },
+  {
+    "id": "q-259",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que realmente acontece quando você deixa o arroz no fogo e vai ver um vídeo:"
+  },
+  {
+    "id": "q-260",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A pior música possível pra tocar num casamento:"
+  },
+  {
+    "id": "q-261",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um recado sincero pra colar na porta da geladeira:"
+  },
+  {
+    "id": "q-262",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que as formigas gritam quando acham uma migalha de bolo no chão:"
+  },
+  {
+    "id": "q-263",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A coisa mais aleatória que já caiu no chão quando você abriu a mochila:"
+  },
+  {
+    "id": "q-264",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um novo sabor de coxinha que ia dividir opiniões no Brasil:"
+  },
+  {
+    "id": "q-265",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que o motorista do ônibus pensa quando você corre atrás dele abanando a mão:"
+  },
+  {
+    "id": "q-266",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A pior hora possível pra começar a soluçar sem parar:"
+  },
+  {
+    "id": "q-267",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um nome sincero pra uma academia onde quase ninguém treina:"
+  },
+  {
+    "id": "q-268",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que o entregador faz quando o porteiro não atende o interfone:"
+  },
+  {
+    "id": "q-269",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A melhor prova de que o verão chegou de verdade:"
+  },
+  {
+    "id": "q-270",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que passa na cabeça de quem leva violão pra praia sem saber tocar direito:"
+  },
+  {
+    "id": "q-271",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Uma coisa que só faz sentido quando você está com muita fome:"
+  },
+  {
+    "id": "q-272",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O pior jeito de descobrir que o seu zíper ficou aberto o dia inteiro:"
+  },
+  {
+    "id": "q-273",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Se o seu colchão pudesse falar, qual seria a primeira reclamação dele:"
+  },
+  {
+    "id": "q-274",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Um brinquedo que deveria existir pra adultos cansados:"
+  },
+  {
+    "id": "q-275",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "O que realmente está escrito na letra de médico da receita:"
+  },
+  {
+    "id": "q-276",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "A pior coisa pra ouvir quando você pergunta 'tá chegando?' pro seu amigo atrasado:"
+  },
+  {
+    "id": "q-277",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A frase mais falsa que alguém fala antes de dar um calote:"
+  },
+  {
+    "id": "q-278",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que realmente passa na cabeça de quem diz 'não precisa trazer nada' pro churrasco:"
+  },
+  {
+    "id": "q-279",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior coisa pra ouvir quando você finalmente junta dinheiro pra viajar:"
+  },
+  {
+    "id": "q-280",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um jeito educado de mandar alguém calar a boca no trabalho:"
+  },
+  {
+    "id": "q-281",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O verdadeiro motivo pelo qual o seu amigo sumiu depois que começou a namorar:"
+  },
+  {
+    "id": "q-282",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Algo que todo mundo jura que não faz, mas faz todo dia no Instagram:"
+  },
+  {
+    "id": "q-283",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior desculpa pra esquecer o aniversário de alguém importante:"
+  },
+  {
+    "id": "q-284",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que o seu chefe realmente quer dizer com 'você tá com um tempinho agora?':"
+  },
+  {
+    "id": "q-285",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um sinal claro de que o casal da foto feliz está brigando muito:"
+  },
+  {
+    "id": "q-286",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O jeito mais rápido de acabar com a paz no grupo dos amigos:"
+  },
+  {
+    "id": "q-287",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A maior mentira que você conta pra si mesmo toda segunda de manhã:"
+  },
+  {
+    "id": "q-288",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que a pessoa realmente quer quando manda 'oi, tudo bem?' depois de 2 anos sumida:"
+  },
+  {
+    "id": "q-289",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior coisa pra descobrir sobre o lugar que você alugou pro feriado:"
+  },
+  {
+    "id": "q-290",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um motivo bem fraco que já fez você criar ranço de alguém:"
+  },
+  {
+    "id": "q-291",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que passa na cabeça de quem paga caro numa água com gás de R$ 18:"
+  },
+  {
+    "id": "q-292",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A frase que sempre vem antes de uma fofoca pesada:"
+  },
+  {
+    "id": "q-293",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O jeito mais feio de dividir a conta num bar com 10 pessoas:"
+  },
+  {
+    "id": "q-294",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um sinal de que você já passou da idade de dormir no colchão no chão:"
+  },
+  {
+    "id": "q-295",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que o garçom faz na cozinha com o prato de quem tratou ele mal:"
+  },
+  {
+    "id": "q-296",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior coisa pra escutar da pessoa que tá dirigindo o carro:"
+  },
+  {
+    "id": "q-297",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um motivo sincero pra sair de fininho da festa sem dar tchau:"
+  },
+  {
+    "id": "q-298",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que realmente significa 'vou ver e te aviso':"
+  },
+  {
+    "id": "q-299",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A maior enganação da vida adulta que ninguém te contou na escola:"
+  },
+  {
+    "id": "q-300",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que o vendedor da loja pensa quando você diz 'só tô dando uma olhadinha':"
+  },
+  {
+    "id": "q-301",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior coisa pra falar quando um amigo mostra a foto do bebê recém-nascido:"
+  },
+  {
+    "id": "q-302",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um sinal de que a pessoa não tem a menor ideia do que tá falando na reunião:"
+  },
+  {
+    "id": "q-303",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O jeito mais constrangedor de perceber que você tava no grupo errado do WhatsApp:"
+  },
+  {
+    "id": "q-304",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A desculpa mais clássica de quem quebrou a dieta na terça-feira:"
+  },
+  {
+    "id": "q-305",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que você realmente sente quando vê alguém postando treino às 5h30 da manhã:"
+  },
+  {
+    "id": "q-306",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior frase pra ouvir do mecânico depois que ele abre o capô do seu carro:"
+  },
+  {
+    "id": "q-307",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um jeito garantido de nunca mais ser convidado pro jantar da firma:"
+  },
+  {
+    "id": "q-308",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que o seu vizinho faz às 7h do domingo que parece de propósito:"
+  },
+  {
+    "id": "q-309",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A maior mentira que existe na descrição de um produto barato online:"
+  },
+  {
+    "id": "q-310",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um sinal de que o seu amigo tá completamente iludido pelo crush:"
+  },
+  {
+    "id": "q-311",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que você gostaria de responder quando perguntam 'e os namoradinhos?':"
+  },
+  {
+    "id": "q-312",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior coisa pra acontecer quando você decide cozinhar pra impressionar alguém:"
+  },
+  {
+    "id": "q-313",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um nome honesto para aquele amigo que só aparece quando precisa de favor:"
+  },
+  {
+    "id": "q-314",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que realmente acontece quando alguém fala 'relaxa, eu conheço um atalho':"
+  },
+  {
+    "id": "q-315",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior coisa pra ler na avaliação do seu perfil de passageiro do Uber:"
+  },
+  {
+    "id": "q-316",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um motivo ridículo pra brigar com o atendimento no chat da loja:"
+  },
+  {
+    "id": "q-317",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que passa na cabeça de quem manda 12 mensagens curtas em vez de uma só:"
+  },
+  {
+    "id": "q-318",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A frase mais perigosa que um amigo fala antes de gastar o que não tem:"
+  },
+  {
+    "id": "q-319",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O verdadeiro motivo pelo qual quase ninguém lê o contrato antes de assinar:"
+  },
+  {
+    "id": "q-320",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior coisa pra ouvir na cadeira do dentista:"
+  },
+  {
+    "id": "q-321",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um sinal de que o encontro tá indo muito mal nos primeiros 5 minutos:"
+  },
+  {
+    "id": "q-322",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que o seu amigo rico não entende sobre a vida de quem pega ônibus:"
+  },
+  {
+    "id": "q-323",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A maior cilada que vem disfarçada de 'oportunidade única':"
+  },
+  {
+    "id": "q-324",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que você realmente pensa quando alguém diz 'dinheiro não traz felicidade':"
+  },
+  {
+    "id": "q-325",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior coisa pra esquecer de desligar quando sai de casa:"
+  },
+  {
+    "id": "q-326",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um jeito certo de deixar o clima estranho num elevador lotado:"
+  },
+  {
+    "id": "q-327",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que a sua conta bancária diria se pudesse mandar um áudio pra você:"
+  },
+  {
+    "id": "q-328",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior resposta quando alguém pergunta 'você gostou do meu corte novo?':"
+  },
+  {
+    "id": "q-329",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um motivo honesto pelo qual você não abriu a mensagem que chegou há 3 dias:"
+  },
+  {
+    "id": "q-330",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que sempre dá errado quando você tenta economizar comprando o mais barato:"
+  },
+  {
+    "id": "q-331",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A frase que entrega na hora que a pessoa nem leu o que você mandou:"
+  },
+  {
+    "id": "q-332",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Um sinal claro de que você precisa dormir mais e mexer menos no celular:"
+  },
+  {
+    "id": "q-333",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que todo mundo pensa mas ninguém fala no amigo secreto da firma:"
+  },
+  {
+    "id": "q-334",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A pior coisa pra ouvir quando você pede ajuda pra montar um móvel:"
+  },
+  {
+    "id": "q-335",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O verdadeiro motivo pelo qual o churrasco nunca sai na hora marcada:"
+  },
+  {
+    "id": "q-336",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Uma coisa que estraga o dia de qualquer um antes mesmo das 9h da manhã:"
+  },
+  {
+    "id": "q-337",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "O que você faz na hora que percebe que curtiu sem querer uma foto de 2019:"
+  },
+  {
+    "id": "q-338",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "A frase mais mentirosa de quem está claramente atrasado:"
+  },
+  {
+    "id": "q-339",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra ouvir no meio do beijo:"
+  },
+  {
+    "id": "q-340",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um motivo bem estranho pra acabar parando na delegacia num sábado:"
+  },
+  {
+    "id": "q-341",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A coisa mais sem noção que alguém já fez pra tentar ficar com outra pessoa:"
+  },
+  {
+    "id": "q-342",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que realmente passa na cabeça de quem volta pro ex pela quarta vez:"
+  },
+  {
+    "id": "q-343",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra encontrar no quarto do motel quando você chega:"
+  },
+  {
+    "id": "q-344",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Uma frase que funciona tanto no médico quanto na cama:"
+  },
+  {
+    "id": "q-345",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O pior jeito de descobrir que o seu ficante é casado:"
+  },
+  {
+    "id": "q-346",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A coisa mais idiota que alguém já fez bêbado pra provar coragem:"
+  },
+  {
+    "id": "q-347",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que nunca deveria ser dito pros pais do seu namorado no primeiro almoço:"
+  },
+  {
+    "id": "q-348",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um nome péssimo pra uma bebida nova de festa universitária:"
+  },
+  {
+    "id": "q-349",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior desculpa pra explicar por que você sumiu na festa por 2 horas:"
+  },
+  {
+    "id": "q-350",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que o segurança da balada já viu e nunca vai contar pra ninguém:"
+  },
+  {
+    "id": "q-351",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra errar o nome na hora H:"
+  },
+  {
+    "id": "q-352",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um sinal claro de que você bebeu além da conta faz tempo:"
+  },
+  {
+    "id": "q-353",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que você definitivamente NÃO quer achar no bolso da calça no dia seguinte da festa:"
+  },
+  {
+    "id": "q-354",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A frase mais estranha pra ouvir num banheiro público:"
+  },
+  {
+    "id": "q-355",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um jeito péssimo de dar em cima de alguém na academia:"
+  },
+  {
+    "id": "q-356",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O pior lugar possível pra dar um beijo em alguém:"
+  },
+  {
+    "id": "q-357",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que realmente acontece quando a luz da balada acende às 5h da manhã:"
+  },
+  {
+    "id": "q-358",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior mensagem pra mandar sem querer no grupo da família:"
+  },
+  {
+    "id": "q-359",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um motivo horrível pra terminar com alguém por mensagem:"
+  },
+  {
+    "id": "q-360",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que a camareira do motel pensa quando vê o quarto depois de um casal animado:"
+  },
+  {
+    "id": "q-361",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A coisa mais vergonhosa que alguém já fez por carência:"
+  },
+  {
+    "id": "q-362",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Uma frase que nunca deveria ser falada num primeiro encontro:"
+  },
+  {
+    "id": "q-363",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O pior jeito de acordar numa casa que você não conhece:"
+  },
+  {
+    "id": "q-364",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que faz você bloquear alguém na hora sem nem pensar duas vezes:"
+  },
+  {
+    "id": "q-365",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra ouvir quando a pessoa tranca a porta do quarto:"
+  },
+  {
+    "id": "q-366",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um nome sincero praquela foto que você tirou às 4h da manhã e se arrependeu:"
+  },
+  {
+    "id": "q-367",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que ninguém quer ouvir do médico depois de um exame de sangue:"
+  },
+  {
+    "id": "q-368",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa que um amigo bêbado pode fazer com o seu celular desbloqueado:"
+  },
+  {
+    "id": "q-369",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um sinal de que o seu vizinho não tem nenhuma noção de privacidade:"
+  },
+  {
+    "id": "q-370",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O jeito mais sem graça de ser pego mentindo pro seu namorado:"
+  },
+  {
+    "id": "q-371",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra falar durante um minuto de silêncio:"
+  },
+  {
+    "id": "q-372",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que realmente faz alguém apagar a conversa inteira do WhatsApp:"
+  },
+  {
+    "id": "q-373",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um presente de dia dos namorados que dá vontade de terminar na hora:"
+  },
+  {
+    "id": "q-374",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra acontecer quando você vai dormir na casa do crush pela primeira vez:"
+  },
+  {
+    "id": "q-375",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que passa na cabeça de quem manda foto sem camisa no primeiro 'oi':"
+  },
+  {
+    "id": "q-376",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um motivo ridículo pra sair correndo de um encontro:"
+  },
+  {
+    "id": "q-377",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A frase mais suspeita pra ouvir de alguém que acabou de chegar atrasado:"
+  },
+  {
+    "id": "q-378",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O pior jeito de tentar disfarçar que soltou um pum no carro fechado:"
+  },
+  {
+    "id": "q-379",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que você nunca deveria pesquisar no computador do trabalho:"
+  },
+  {
+    "id": "q-380",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra responder quando perguntam 'com quantas pessoas você já ficou?':"
+  },
+  {
+    "id": "q-381",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um jeito garantido de arruinar o clima na hora de dormir junto:"
+  },
+  {
+    "id": "q-382",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que o motorista do ônibus de viagem vê no fundo do ônibus e finge que não viu:"
+  },
+  {
+    "id": "q-383",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A coisa mais maluca que alguém já prometeu quando tava bêbado:"
+  },
+  {
+    "id": "q-384",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um nome péssimo para um perfil secreto no Instagram:"
+  },
+  {
+    "id": "q-385",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra ouvir do seu amigo quando vocês dois estão no hospital:"
+  },
+  {
+    "id": "q-386",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que faz qualquer pessoa perder o encanto em 2 segundos:"
+  },
+  {
+    "id": "q-387",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A desculpa mais fraca de quem foi flagrado olhando o celular do outro:"
+  },
+  {
+    "id": "q-388",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um sinal claro de que a viagem de amigos vai virar briga:"
+  },
+  {
+    "id": "q-389",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra descobrir sobre o seu chefe fora do trabalho:"
+  },
+  {
+    "id": "q-390",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que você faria se visse seu ex trabalhando no caixa do mercado:"
+  },
+  {
+    "id": "q-391",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Uma frase que funciona tanto numa briga de trânsito quanto num término:"
+  },
+  {
+    "id": "q-392",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra dizer depois de dormir com alguém pela primeira vez:"
+  },
+  {
+    "id": "q-393",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um motivo bizarro pelo qual alguém foi expulso da academia:"
+  },
+  {
+    "id": "q-394",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que realmente tem naquela pasta escondida do celular:"
+  },
+  {
+    "id": "q-395",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra acontecer quando falta luz no meio da festa:"
+  },
+  {
+    "id": "q-396",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um jeito péssimo de tentar fazer ciúme no ex:"
+  },
+  {
+    "id": "q-397",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que você nunca quer ouvir de quem está fazendo a sua comida:"
+  },
+  {
+    "id": "q-398",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra esquecer na casa de quem você acabou de conhecer:"
+  },
+  {
+    "id": "q-399",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um sinal de que o date só queria comida de graça:"
+  },
+  {
+    "id": "q-400",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que o diabo anota no caderninho quando vê as suas escolhas amorosas:"
+  },
+  {
+    "id": "q-401",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior frase pra mandar pra pessoa errada no WhatsApp:"
+  },
+  {
+    "id": "q-402",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um jeito horrível de descobrir que você foi traído:"
+  },
+  {
+    "id": "q-403",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que realmente aconteceu naquela noite que o grupo jurou nunca mais falar:"
+  },
+  {
+    "id": "q-404",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra ouvir num elevador que acabou de travar:"
+  },
+  {
+    "id": "q-405",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um motivo bem suspeito pra alguém andar com uma pá no porta-malas:"
+  },
+  {
+    "id": "q-406",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que ninguém tem coragem de falar na cara do amigo chato:"
+  },
+  {
+    "id": "q-407",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra gritar quando você entra numa sala cheia de gente:"
+  },
+  {
+    "id": "q-408",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um jeito bem sem noção de pedir o Pix de volta depois de terminar:"
+  },
+  {
+    "id": "q-409",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que realmente passa na cabeça de quem dá uma olhada pro lado na hora do beijo:"
+  },
+  {
+    "id": "q-410",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra achar dentro de uma geladeira de república:"
+  },
+  {
+    "id": "q-411",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Uma regra que deveria valer pra todo mundo que bebe demais na festa:"
+  },
+  {
+    "id": "q-412",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O pior elogio que alguém pode tentar te fazer na balada:"
+  },
+  {
+    "id": "q-413",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que você nunca quer ver aparecendo na tela quando compartilha o celular na TV:"
+  },
+  {
+    "id": "q-414",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra fazer quando você percebe que bebeu demais no bar:"
+  },
+  {
+    "id": "q-415",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um motivo absurdo pra alguém começar a chorar do nada numa festa:"
+  },
+  {
+    "id": "q-416",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que a câmera de segurança da sua rua já gravou que te daria vergonha:"
+  },
+  {
+    "id": "q-417",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra responder quando a polícia pergunta pra onde você tá indo:"
+  },
+  {
+    "id": "q-418",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um nome perfeito pra um grupo secreto criado pra falar mal de alguém:"
+  },
+  {
+    "id": "q-419",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que estraga qualquer clima romântico em 1 segundo:"
+  },
+  {
+    "id": "q-420",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior coisa pra escutar dos vizinhos através da parede fina:"
+  },
+  {
+    "id": "q-421",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um motivo vergonhoso pra ter que chamar os bombeiros em casa:"
+  },
+  {
+    "id": "q-422",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O que você nunca quer descobrir sobre o passado dos seus pais:"
+  },
+  {
+    "id": "q-423",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "A pior frase pra dizer no microfone de um karaokê lotado:"
+  },
+  {
+    "id": "q-424",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "O jeito mais tosco de tentar disfarçar que você tá bêbado na frente da família:"
+  },
+  {
+    "id": "q-425",
+    "category": "o-tema-e-voce",
+    "level": "leve",
+    "prompt": "A primeira coisa que {{jogador}} compraria se achasse R$ 500 na rua:"
+  },
+  {
+    "id": "q-426",
+    "category": "o-tema-e-voce",
+    "level": "leve",
+    "prompt": "O talento escondido mais inútil que {{jogador}} tem:"
+  },
+  {
+    "id": "q-427",
+    "category": "o-tema-e-voce",
+    "level": "leve",
+    "prompt": "O nome do canal do YouTube que {{jogador}} criaria se ficasse sem emprego:"
+  },
+  {
+    "id": "q-428",
+    "category": "o-tema-e-voce",
+    "level": "leve",
+    "prompt": "Por que {{jogador1}} e {{jogador2}} seriam a pior dupla num programa de culinária?"
+  },
+  {
+    "id": "q-429",
+    "category": "o-tema-e-voce",
+    "level": "leve",
+    "prompt": "A desculpa que {{jogador}} sempre usa pra chegar atrasado(a):"
+  },
+  {
+    "id": "q-430",
+    "category": "o-tema-e-voce",
+    "level": "leve",
+    "prompt": "O que {{jogador}} levaria sozinho(a) pra uma ilha deserta:"
+  },
+  {
+    "id": "q-431",
+    "category": "o-tema-e-voce",
+    "level": "leve",
+    "prompt": "Se {{jogador}} virasse prefeito(a) da cidade, qual seria a primeira obra?"
+  },
+  {
+    "id": "q-432",
+    "category": "o-tema-e-voce",
+    "level": "leve",
+    "prompt": "O motivo pelo qual {{jogador1}} e {{jogador2}} se perderiam mesmo usando GPS:"
+  },
+  {
+    "id": "q-433",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "O que {{jogador}} realmente faz quando diz que 'tá estudando':"
+  },
+  {
+    "id": "q-434",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "A maior mentira que {{jogador}} conta toda vez que sai com a galera:"
+  },
+  {
+    "id": "q-435",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "Por que {{jogador}} nunca deveria ficar responsável por escolher o restaurante?"
+  },
+  {
+    "id": "q-436",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "O que faz {{jogador}} perder a paciência em menos de 10 segundos:"
+  },
+  {
+    "id": "q-437",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "Se {{jogador1}} e {{jogador2}} dividissem apartamento, qual seria a primeira briga?"
+  },
+  {
+    "id": "q-438",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "O motivo real pelo qual {{jogador}} gastou todo o dinheiro antes do dia 15:"
+  },
+  {
+    "id": "q-439",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "A coisa que {{jogador}} jura que faz bem, mas ninguém tem coragem de avisar:"
+  },
+  {
+    "id": "q-440",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "O que {{jogador}} postaria nos stories se achasse que ficou rico(a):"
+  },
+  {
+    "id": "q-441",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "Por que {{jogador1}} jamais deveria emprestar o carro pra {{jogador2}}?"
+  },
+  {
+    "id": "q-442",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "O conselho mais furado que {{jogador}} daria pra um amigo sofrendo por amor:"
+  },
+  {
+    "id": "q-443",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "A primeira coisa que {{jogador}} faz quando entra numa festa onde não conhece ninguém:"
+  },
+  {
+    "id": "q-444",
+    "category": "o-tema-e-voce",
+    "level": "acido",
+    "prompt": "O que {{jogador}} fala no grupo vs. o que realmente faz em casa:"
+  },
+  {
+    "id": "q-445",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O motivo pelo qual {{jogador}} nunca pode beber de estômago vazio:"
+  },
+  {
+    "id": "q-446",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "A pior decisão que {{jogador}} já tomou depois das 2h da manhã:"
+  },
+  {
+    "id": "q-447",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O que {{jogador}} faz escondido quando acha que ninguém da mesa sabe:"
+  },
+  {
+    "id": "q-448",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "Se {{jogador1}} e {{jogador2}} fugissem do país hoje, qual teria sido o motivo?"
+  },
+  {
+    "id": "q-449",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "A mensagem que {{jogador}} mandaria pro ex depois de três drinks:"
+  },
+  {
+    "id": "q-450",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O que {{jogador}} jamais deixaria a mãe ver na galeria de fotos do celular:"
+  },
+  {
+    "id": "q-451",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "Por que {{jogador}} já quase passou vergonha num primeiro encontro?"
+  },
+  {
+    "id": "q-452",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "A coisa mais maluca que {{jogador1}} convenceria {{jogador2}} a fazer bêbado(a):"
+  },
+  {
+    "id": "q-453",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O verdadeiro motivo pelo qual {{jogador}} sumiu no meio do último rolê:"
+  },
+  {
+    "id": "q-454",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O que {{jogador}} diria se fosse pego(a) no flagra falando mal de alguém:"
+  },
+  {
+    "id": "q-455",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "A pior mentira que {{jogador}} já contou pra conseguir ficar com alguém:"
+  },
+  {
+    "id": "q-456",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "Por que {{jogador1}} e {{jogador2}} nunca deveriam ir juntos pro mesmo motel?"
+  },
+  {
+    "id": "q-457",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O que {{jogador}} promete toda segunda de manhã depois de um fim de semana pesado:"
+  },
+  {
+    "id": "q-458",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "A coisa mais sem noção que {{jogador}} faria por R$ 1.000 no Pix agora:"
+  },
+  {
+    "id": "q-459",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O apelido secreto que os exs de {{jogador}} dão pra ele(a):"
+  },
+  {
+    "id": "q-460",
+    "category": "o-tema-e-voce",
+    "level": "sem-filtro",
+    "prompt": "O que aconteceria se {{jogador1}} pegasse o celular desbloqueado de {{jogador2}} por 1 minuto:"
   }
 ]

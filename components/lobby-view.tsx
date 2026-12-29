@@ -10,6 +10,7 @@ import {
   Tv,
   UserPlus,
 } from "lucide-react";
+import { ENABLE_LOCAL_TEST_UI } from "@/lib/dev-flags";
 import {
   addMockBot,
   removePlayer,
@@ -20,7 +21,7 @@ import {
   AVATAR_OPTIONS,
   CATEGORY_META,
   GAME_META,
-  INTENSITY_META,
+  getIntensityLabel,
   type Player,
   type RoomState,
 } from "@/lib/types";
@@ -167,7 +168,7 @@ export function LobbyView({ room, activePlayer }: LobbyViewProps) {
           <span className="text-xs font-bold text-[#fff6e5]/70">
             Jogadores ({room.players.length}/10)
           </span>
-          {activePlayer.isHost && (
+          {ENABLE_LOCAL_TEST_UI && activePlayer.isHost && (
             <button
               type="button"
               onClick={() => addMockBot(room.code)}
@@ -229,7 +230,7 @@ export function LobbyView({ room, activePlayer }: LobbyViewProps) {
               {room.config.rounds} rodadas
             </span>
             <span className="rounded-lg bg-[#0e1026] border border-[#fff6e5]/15 px-3 py-1.5 text-[#fff6e5]/85">
-              {INTENSITY_META[room.config.intensity].label}
+              {getIntensityLabel(room.config.gameId, room.config.intensity)}
             </span>
             {gameMeta.supportsCategory && (
               <span className="rounded-lg bg-[#0e1026] border border-[#fff6e5]/15 px-3 py-1.5 text-[#fff6e5]/85">

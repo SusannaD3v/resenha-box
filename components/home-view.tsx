@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, ArrowRight, Bot, Trophy, Tv, Users } from "lucide-react";
+import { ENABLE_LOCAL_TEST_UI } from "@/lib/dev-flags";
 import {
   createFibbageAwardsPreviewRoom,
   createRoom,
@@ -17,7 +18,7 @@ import {
   AVATAR_OPTIONS,
   CATEGORY_META,
   GAME_META,
-  INTENSITY_META,
+  getIntensityLabel,
   type AvatarId,
   type GameCategory,
   type GameId,
@@ -231,7 +232,10 @@ export function HomeView() {
                   {targetRoom.config.rounds} rodadas
                 </span>
                 <span className="rounded-lg bg-[#0e1026] border border-[#fff6e5]/15 px-2.5 py-1 text-[#fff6e5]/80">
-                  {INTENSITY_META[targetRoom.config.intensity].label}
+                  {getIntensityLabel(
+                    targetRoom.config.gameId,
+                    targetRoom.config.intensity
+                  )}
                 </span>
                 {GAME_META[targetRoom.config.gameId].supportsCategory && (
                   <span className="rounded-lg bg-[#0e1026] border border-[#fff6e5]/15 px-2.5 py-1 text-[#fff6e5]/80">
@@ -322,6 +326,7 @@ export function HomeView() {
         </section>
 
         {/* Temporary Solo Test Launcher */}
+        {ENABLE_LOCAL_TEST_UI && (
         <section className="box-card rounded-2xl p-4 flex flex-col gap-3">
           <div className="flex items-center justify-between">
             <span className="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#ffb703]">
@@ -404,6 +409,7 @@ export function HomeView() {
             </button>
           </div>
         </section>
+        )}
       </div>
     </main>
   );

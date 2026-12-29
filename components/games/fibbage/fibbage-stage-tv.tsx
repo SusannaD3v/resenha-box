@@ -12,7 +12,7 @@ import {
   stopElevatorMusic,
   unlockAudio,
 } from "@/lib/sound-fx";
-import { INTENSITY_META, type Player, type RoomState } from "@/lib/types";
+import { getIntensityLabel, type Player, type RoomState } from "@/lib/types";
 import { AvatarBadge } from "../../avatar-badge";
 import { ShotGlassIcon } from "../../ui/shot-glass-icon";
 import { FibbageAwardsShow } from "./fibbage-awards-show";
@@ -186,7 +186,7 @@ export function FibbageStageTV({ room, dispatch }: FibbageStageTVProps) {
 
             <div className="flex flex-wrap items-center gap-2 text-sm font-extrabold">
               <span className="rounded-lg border border-[#fff6e5]/20 bg-[#10132a]/80 px-3 py-1 text-[#fff6e5]">
-                {INTENSITY_META[room.config.intensity].label}
+                {getIntensityLabel(room.config.gameId, room.config.intensity)}
               </span>
               <span className="rounded-lg border border-[#fff6e5]/20 bg-[#10132a]/80 px-3 py-1 text-[#fff6e5]">
                 Rodada {room.currentRound}/{room.config.rounds}

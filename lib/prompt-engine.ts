@@ -61,9 +61,15 @@ export function interpolatePrompt(
  */
 export function filterByIntensity<T extends { level: IntensityLevel }>(
   deck: T[],
-  intensity: IntensityLevel
+  intensity: IntensityLevel,
+  opts?: { mergeSpicy?: boolean }
 ): T[] {
-  const exact = deck.filter((item) => item.level === intensity);
+  const exact =
+    opts?.mergeSpicy && (intensity === "acido" || intensity === "sem-filtro")
+      ? deck.filter(
+          (item) => item.level === "acido" || item.level === "sem-filtro"
+        )
+      : deck.filter((item) => item.level === intensity);
   if (exact.length > 0) return exact;
   return deck;
 }

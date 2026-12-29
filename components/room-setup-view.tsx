@@ -3,12 +3,14 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, ChevronRight, Minus, Plus } from "lucide-react";
+import { ENABLE_LOCAL_TEST_UI } from "@/lib/dev-flags";
 import { createRoom } from "@/lib/room-store";
 import {
   AVATAR_OPTIONS,
   CATEGORY_META,
   GAME_META,
-  INTENSITY_META,
+  getIntensityOptions,
+  mergesSpicyIntensity,
   type AvatarId,
   type DisplayMode,
   type GameCategory,
@@ -41,12 +43,15 @@ export function RoomSetupView() {
   const [displayMode, setDisplayMode] = useState<DisplayMode>("mobile-only");
   const [fibbageTruthSec, setFibbageTruthSec] = useState(65);
   const [fibbageBluffSec, setFibbageBluffSec] = useState(45);
-  const [seedMockBots, setSeedMockBots] = useState(true);
+  const [seedMockBots, setSeedMockBots] = useState(ENABLE_LOCAL_TEST_UI);
 
   const selectedGame = GAME_META[gameId];
 
   const handleSelectGame = (id: GameId) => {
     setGameId(id);
+    if (mergesSpicyIntensity(id) && intensity === "sem-filtro") {
+      setIntensity("acido");
+    }
     setStep("config");
   };
 
@@ -171,14 +176,13 @@ export function RoomSetupView() {
                 </span>
                 <AppSelect
                   ariaLabel="Nível"
-                  value={intensity}
+                  value={
+                    mergesSpicyIntensity(gameId) && intensity === "sem-filtro"
+                      ? "acido"
+                      : intensity
+                  }
                   onChange={setIntensity}
-                  options={(Object.keys(INTENSITY_META) as IntensityLevel[]).map(
-                    (lvl) => ({
-                      value: lvl,
-                      label: INTENSITY_META[lvl].label,
-                    })
-                  )}
+                  options={getIntensityOptions(gameId)}
                 />
               </div>
 
@@ -338,6 +342,7 @@ export function RoomSetupView() {
               </div>
             </div>
 
+            {ENABLE_LOCAL_TEST_UI && (
             <button
               type="button"
               role="switch"
@@ -358,6 +363,7 @@ export function RoomSetupView() {
                 />
               </span>
             </button>
+            )}
           </section>
 
           <button

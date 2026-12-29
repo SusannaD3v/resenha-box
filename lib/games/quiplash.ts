@@ -46,7 +46,9 @@ export function startQuiplashRound(room: RoomState): RoomState {
   const ordered = shuffle(players);
 
   // Quiplash mistura aleatoriamente prompts gerais de criatividade e prompts com {{jogador}}
-  const byIntensity = filterByIntensity(DECK, room.config.intensity);
+  const byIntensity = filterByIntensity(DECK, room.config.intensity, {
+    mergeSpicy: true,
+  });
 
   const { picked, nextUsedIds } = pickUnusedItems(
     byIntensity,
