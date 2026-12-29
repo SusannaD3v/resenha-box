@@ -367,9 +367,16 @@ export function HomeView() {
               {
                 gameId: "drawful" as GameId,
                 category: "classico" as GameCategory,
+                mode: "stage-tv" as const,
+                name: "Drawful TV",
+                desc: "Palco + Celular",
+              },
+              {
+                gameId: "drawful" as GameId,
+                category: "classico" as GameCategory,
                 mode: "mobile-only" as const,
                 name: "Drawful",
-                desc: "Desenho & blefe",
+                desc: "Só Celular",
               },
               {
                 gameId: "pictionary" as GameId,
