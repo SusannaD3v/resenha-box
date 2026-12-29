@@ -29,6 +29,7 @@ import { FibbageAwardsShow } from "./fibbage/fibbage-awards-show";
 import { FibbageDrinkScreen } from "./fibbage/fibbage-drink-screen";
 import { FibbageReactionBar } from "./fibbage/fibbage-reactions";
 import { FibbageRevealShow } from "./fibbage/fibbage-reveal-show";
+import { PlayerWaitStrip } from "./player-wait-strip";
 import { FibbageScoreboard } from "./fibbage/fibbage-scoreboard";
 import { FibbagePromptCard, FibbageTimerBar } from "./fibbage/fibbage-shell";
 
@@ -139,9 +140,6 @@ export function FibbagePlay({
     const myBatch = batchSecrets.filter((s) => s.playerId === player.id);
     const answeredByMe = myBatch.filter((s) => s.realAnswer !== null).length;
     const nextSecret = myBatch.find((s) => s.realAnswer === null);
-    const pendingPlayers = new Set(
-      batchSecrets.filter((s) => s.realAnswer === null).map((s) => s.playerId)
-    ).size;
 
     return (
       <div className="flex flex-col gap-5 pb-20">
@@ -153,6 +151,21 @@ export function FibbagePlay({
             myBatch.length > 1
               ? `SUAS VERDADES (${Math.min(answeredByMe + 1, myBatch.length)}/${myBatch.length})`
               : "SUA VERDADE"
+          }
+        />
+
+        <PlayerWaitStrip
+          players={room.players}
+          readyIds={
+            new Set(
+              room.players
+                .filter((p) =>
+                  batchSecrets
+                    .filter((s) => s.playerId === p.id)
+                    .every((s) => s.realAnswer !== null)
+                )
+                .map((p) => p.id)
+            )
           }
         />
 
@@ -242,9 +255,6 @@ export function FibbagePlay({
             <p className="text-xl font-black uppercase tracking-tight text-[#fff6e5]">
               Enviado!
             </p>
-            <p className="text-sm font-semibold text-[#fff6e5]/70">
-              Aguardando {pendingPlayers} pessoa(s) na mesa...
-            </p>
           </motion.div>
         )}
       </div>
@@ -294,6 +304,12 @@ export function FibbagePlay({
           label={`BLEFES NA MESA (${submittedCount}/${totalBluffers})`}
         />
 
+        <PlayerWaitStrip
+          players={room.players}
+          readyIds={new Set(Object.keys(fb.lies))}
+          excludeIds={fb.subjectPlayerId ? new Set([fb.subjectPlayerId]) : undefined}
+        />
+
         <FibbagePromptCard
           tag="INVENTE UMA MENTIRA"
           prompt={fb.currentPrompt}
@@ -333,9 +349,6 @@ export function FibbagePlay({
             <CheckCircle2 className="h-10 w-10 text-[#00e5c3]" />
             <p className="text-lg font-black uppercase text-[#fff6e5]">
               Blefe lançado!
-            </p>
-            <p className="text-xs font-semibold text-[#fff6e5]/70">
-              Esperando os outros mentirosos... ({submittedCount}/{totalBluffers})
             </p>
           </motion.div>
         ) : (
@@ -483,6 +496,13 @@ export function FibbagePlay({
             );
           })}
         </div>
+
+        <PlayerWaitStrip
+          players={room.players}
+          readyIds={new Set(Object.keys(fb.votes))}
+          excludeIds={fb.subjectPlayerId ? new Set([fb.subjectPlayerId]) : undefined}
+          className="mt-10"
+        />
       </div>
     );
   }

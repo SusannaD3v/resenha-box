@@ -43,6 +43,7 @@ import {
   FibbageAudioUnlockBanner,
   FibbageTimerBar,
 } from "./fibbage/fibbage-shell";
+import { PlayerWaitStrip } from "./player-wait-strip";
 
 interface Props {
   room: RoomState;
@@ -230,11 +231,6 @@ export function QuiplashPlay({ room, player, dispatch }: Props) {
     const pendingDuels = myDuels.filter((d) =>
       d.playerAId === player.id ? d.answerA === null : d.answerB === null
     );
-    const totalPendingAll = q.duels.reduce(
-      (acc, d) =>
-        acc + (d.answerA === null ? 1 : 0) + (d.answerB === null ? 1 : 0),
-      0
-    );
 
     const currentDuel = pendingDuels[0] ?? null;
     const currentStep = myDuels.length - pendingDuels.length + 1;
@@ -276,6 +272,24 @@ export function QuiplashPlay({ room, player, dispatch }: Props) {
           label="TEMPO PARA RESPONDER"
         />
 
+        <PlayerWaitStrip
+          players={room.players}
+          readyIds={
+            new Set(
+              room.players
+                .filter(
+                  (p) =>
+                    !q.duels.some(
+                      (d) =>
+                        (d.playerAId === p.id && d.answerA === null) ||
+                        (d.playerBId === p.id && d.answerB === null)
+                    )
+                )
+                .map((p) => p.id)
+            )
+          }
+        />
+
         {!currentDuel ? (
           <>
             <motion.div
@@ -286,10 +300,6 @@ export function QuiplashPlay({ room, player, dispatch }: Props) {
               <CheckCircle2 className="h-10 w-10 text-[#00e5c3]" />
               <p className="font-display text-xl font-extrabold text-[#fff6e5]">
                 Respostas enviadas!
-              </p>
-              <p className="text-sm font-medium text-[#fff6e5]/70">
-                Faltam {totalPendingAll}{" "}
-                {totalPendingAll === 1 ? "resposta" : "respostas"} na mesa.
               </p>
               {hasBots && (
                 <button
@@ -699,6 +709,15 @@ export function QuiplashPlay({ room, player, dispatch }: Props) {
           >
             Simular votos dos bots
           </button>
+        )}
+
+        {q.phase === "voting" && (
+          <PlayerWaitStrip
+            players={room.players}
+            readyIds={new Set(Object.keys(duel.votes))}
+            excludeIds={new Set([duel.playerAId, duel.playerBId])}
+            className="mt-10"
+          />
         )}
 
         {q.phase === "duel-reveal" &&

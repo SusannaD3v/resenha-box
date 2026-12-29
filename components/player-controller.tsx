@@ -331,6 +331,8 @@ export function PlayerController({ code }: { code: string }) {
     room.status !== "lobby" && room.config.gameId === "fibbage";
   const isQuiplashActive =
     room.status !== "lobby" && room.config.gameId === "quiplash";
+  const isDrawfulActive =
+    room.status !== "lobby" && room.config.gameId === "drawful";
 
   const isWidePhase =
     room.status !== "lobby" &&
@@ -343,7 +345,13 @@ export function PlayerController({ code }: { code: string }) {
         (room.quiplash?.phase === "game-over" ||
           room.quiplash?.phase === "round-scoreboard" ||
           room.quiplash?.phase === "drink-penalty" ||
-          room.quiplash?.phase === "duel-reveal")));
+          room.quiplash?.phase === "duel-reveal")) ||
+      (room.config.gameId === "drawful" &&
+        (room.drawful?.phase === "game-over" ||
+          room.drawful?.phase === "awards" ||
+          room.drawful?.phase === "round-scoreboard" ||
+          room.drawful?.phase === "drink-penalty" ||
+          room.drawful?.phase === "reveal")));
 
   const content = (
     <main
@@ -385,7 +393,7 @@ export function PlayerController({ code }: { code: string }) {
           </div>
 
           <div className="flex items-center gap-2">
-            {(isFibbageActive || isQuiplashActive) &&
+            {(isFibbageActive || isQuiplashActive || isDrawfulActive) &&
               room.config.displayMode !== "stage-tv" && (
                 <FibbageSoundToggle scope="mobile" />
               )}

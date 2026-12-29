@@ -6,6 +6,7 @@ import { useRoom } from "@/hooks/use-room";
 import { configureAudioChannel } from "@/lib/sound-fx";
 import { GAME_META, getIntensityLabel } from "@/lib/types";
 import { AvatarBadge } from "./avatar-badge";
+import { DrawfulStageTV } from "./games/drawful/drawful-stage-tv";
 import { FibbageStageBackdrop } from "./games/fibbage/fibbage-shell";
 import { FibbageStageTV } from "./games/fibbage/fibbage-stage-tv";
 import { QuiplashStageTV } from "./games/quiplash/quiplash-stage-tv";
@@ -65,6 +66,8 @@ export function StageView({ code }: { code: string }) {
     room.status !== "lobby" && room.config.gameId === "fibbage";
   const isQuiplashActive =
     room.status !== "lobby" && room.config.gameId === "quiplash";
+  const isDrawfulActive =
+    room.status !== "lobby" && room.config.gameId === "drawful";
 
   if (isFibbageActive) {
     return (
@@ -78,6 +81,14 @@ export function StageView({ code }: { code: string }) {
     return (
       <FibbageStageBackdrop stageMode>
         <QuiplashStageTV room={room} dispatch={dispatch} />
+      </FibbageStageBackdrop>
+    );
+  }
+
+  if (isDrawfulActive) {
+    return (
+      <FibbageStageBackdrop stageMode>
+        <DrawfulStageTV room={room} dispatch={dispatch} />
       </FibbageStageBackdrop>
     );
   }

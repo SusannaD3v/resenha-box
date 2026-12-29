@@ -113,7 +113,7 @@ export function HomeView() {
       seedBotCount: 7,
       config: {
         gameId,
-        rounds: 3,
+        rounds: 1,
         intensity: "acido",
         category,
         drinkMode: true,

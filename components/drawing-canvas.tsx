@@ -114,18 +114,24 @@ export function DrawingCanvas({
     onSubmit(canvas.toDataURL("image/png"));
   };
 
+  const isDrawful = mode === "drawful";
+  const canvasWidth = isDrawful ? 560 : 480;
+  const canvasHeight = isDrawful ? 640 : 360;
+
   return (
     <div className="flex flex-col gap-3">
       <div className="relative overflow-hidden rounded-2xl border-[3px] border-[#090b1a] bg-[#0c0f24] shadow-[4px_4px_0_#090b1a]">
         <canvas
           ref={canvasRef}
-          width={480}
-          height={360}
+          width={canvasWidth}
+          height={canvasHeight}
           onPointerDown={handlePointerDown}
           onPointerMove={handlePointerMove}
           onPointerUp={handlePointerUp}
           onPointerCancel={handlePointerUp}
-          className="w-full aspect-[4/3] touch-none cursor-crosshair block"
+          className={`w-full touch-none cursor-crosshair block ${
+            isDrawful ? "aspect-[7/8] min-h-[50dvh]" : "aspect-[4/3]"
+          }`}
         />
         {mode === "drawful" && (
           <span className="pointer-events-none absolute top-2.5 right-2.5 rounded-lg border-2 border-[#090b1a] bg-[#171b3a]/90 px-2.5 py-0.5 text-[11px] font-bold text-[#fff6e5]/80 shadow-[2px_2px_0_#090b1a]">

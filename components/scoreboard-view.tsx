@@ -27,7 +27,7 @@ export function ScoreboardView({
     <div className={`flex flex-col ${stageMode ? "gap-4" : "gap-3"}`}>
       {isFinal && sorted[0] && (
         <div
-          className={`flex flex-col items-center justify-center rounded-2xl border-[3px] border-[#090b1a] bg-[#fff6e5] text-[#0e1026] text-center shadow-[6px_6px_0_#ffb703] ${
+          className={`flex flex-col items-center justify-center rounded-2xl border-[3px] border-[#ffb703] bg-gradient-to-br from-[#272d62] via-[#1c214a] to-[#131634] text-[#fff6e5] text-center shadow-[0_0_32px_rgba(255,183,3,0.2),6px_6px_0_#ffb703] ${
             stageMode ? "p-8 gap-3" : "p-5 gap-2"
           }`}
         >
@@ -46,14 +46,14 @@ export function ScoreboardView({
             />
             <div className="text-left">
               <p
-                className={`font-display font-extrabold text-[#0e1026] leading-tight ${
+                className={`font-display font-extrabold text-[#fff6e5] leading-tight ${
                   stageMode ? "text-4xl" : "text-2xl"
                 }`}
               >
                 {sorted[0].name}
               </p>
               <p
-                className={`font-mono tabular-nums font-extrabold text-[#ff4d6d] ${
+                className={`font-mono tabular-nums font-extrabold text-[#ffb703] ${
                   stageMode ? "text-2xl" : "text-base"
                 }`}
               >

@@ -332,7 +332,26 @@ export interface DrawfulDrawing {
   lies: Record<string, string>; // playerId -> fake title
   options: FibbageOption[];
   votes: Record<string, string>; // voterId -> optionId
+  ratings: Record<string, "like" | "dislike">; // playerId -> like/dislike
   turnPoints: Record<string, number>;
+}
+
+export interface DrawfulGalleryEntry {
+  id: string;
+  artistId: string;
+  realPrompt: string;
+  imageDataUrl: string;
+  likes: number;
+  dislikes: number;
+}
+
+export interface DrawfulMatchStats {
+  artistGuessedCount: Record<string, number>; // artistId -> total people who guessed their drawings
+  artistMissedCount: Record<string, number>; // artistId -> total people who failed to guess their drawings
+  correctGuessCount: Record<string, number>; // playerId -> total other drawings guessed right
+  fooledCount: Record<string, number>; // playerId -> total people fooled by fake titles
+  shotsCount: Record<string, number>; // playerId -> total shots taken (Modo Shot)
+  gallery: DrawfulGalleryEntry[];
 }
 
 export interface DrawfulState {
@@ -342,9 +361,14 @@ export interface DrawfulState {
     | "voting"
     | "reveal"
     | "round-scoreboard"
+    | "drink-penalty"
+    | "awards"
     | "game-over";
   drawings: DrawfulDrawing[];
   activeDrawingIndex: number;
+  stats: DrawfulMatchStats;
+  phaseEndsAt: number | null;
+  phaseDurationSec: number;
 }
 
 export interface PictionaryOption {
@@ -391,6 +415,8 @@ export interface RoomState {
   code: string;
   createdAt: number;
   updatedAt: number;
+  /** Monotonic counter bumped on startGame / returnToLobby so resets always beat stale states */
+  matchGeneration?: number;
   status: RoomStatus;
   config: RoomConfig;
   players: Player[];

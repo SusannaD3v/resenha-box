@@ -297,7 +297,7 @@ export function FibbageAwardsShow({
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: 0.2 }}
-              className={`max-w-3xl rounded-2xl border-2 border-[#10132a] bg-[#fff6e5] px-6 py-4 font-black text-[#10132a] shadow-[5px_5px_0_#ffb703] [overflow-wrap:anywhere] ${
+              className={`max-w-3xl rounded-2xl border-2 border-[#ffb703] bg-[#0e1026] px-6 py-4 font-black text-[#fff6e5] shadow-[5px_5px_0_#ffb703] [overflow-wrap:anywhere] ${
                 stageMode ? "text-3xl lg:text-4xl" : "text-lg"
               }`}
             >
@@ -318,7 +318,7 @@ export function FibbageAwardsShow({
                   stiffness: 380,
                   damping: 18,
                 }}
-                className={`flex flex-col items-center gap-2 rounded-2xl border-[3px] border-[#10132a] bg-[#fff6e5] text-[#10132a] shadow-[5px_5px_0_#000] ${
+                className={`flex flex-col items-center gap-2 rounded-2xl border-[3px] border-[#fff6e5]/20 bg-[#171b3a] text-[#fff6e5] shadow-[5px_5px_0_#090b1a] ${
                   stageMode ? "px-7 py-5 min-w-44" : "px-5 py-3.5 min-w-28"
                 }`}
               >

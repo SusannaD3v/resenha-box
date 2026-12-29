@@ -1,5 +1,7 @@
 import {
   advanceDrawful,
+  expireDrawfulPhase,
+  rateDrawfulDrawing,
   simulateDrawfulBots,
   startDrawfulRound,
   submitDrawfulDrawing,
@@ -34,6 +36,11 @@ import {
   submitQuiplashVote,
 } from "./games/quiplash";
 import type { RealtimeChannel } from "@supabase/supabase-js";
+import { syncRemotePromptHistory } from "./prompt-engine";
+import {
+  compareRoomProgress,
+  mergeConcurrentRoomState,
+} from "./room-merge";
 import { getSupabaseClient } from "./supabase";
 import {
   AVATAR_OPTIONS,
@@ -65,50 +72,157 @@ type RoomListener = (state: RoomState | null) => void;
 
 const listeners = new Map<string, Set<RoomListener>>();
 const remoteChannels = new Map<string, RealtimeChannel>();
+const inFlightPushes = new Set<string>();
+const dirtyPushes = new Set<string>();
 let broadcastChannel: BroadcastChannel | null = null;
+
+function persistLocalRoom(state: RoomState): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem(
+      `${STORAGE_PREFIX}${state.code}`,
+      JSON.stringify(state)
+    );
+  } catch {
+    // ignore storage quota errors
+  }
+}
 
 function applyRemoteRoom(remote: RoomState): RoomState {
   const code = remote.code.toUpperCase();
   const normalized: RoomState = { ...remote, code };
   const local = loadRoom(code);
 
-  if (local && local.updatedAt > normalized.updatedAt) {
-    return local;
+  if (local) {
+    // Always reconcile concurrent submissions & phase progress so:
+    // 1) Two players submitting at the same time never overwrite each other
+    // 2) Delayed/out-of-order realtime events NEVER regress a phase (e.g. reveal -> voting)
+    const { state: merged, needsRePush, changedLocal } =
+      mergeConcurrentRoomState(local, normalized);
+
+    if (changedLocal) {
+      persistLocalRoom(merged);
+      notifyListeners(code, merged);
+    }
+
+    if (needsRePush) {
+      schedulePushToSupabase(code);
+    }
+
+    return merged;
   }
 
-  if (typeof window !== "undefined") {
-    try {
-      window.localStorage.setItem(
-        `${STORAGE_PREFIX}${code}`,
-        JSON.stringify(normalized)
-      );
-    } catch {
-      // ignore storage quota errors
-    }
-  }
+  persistLocalRoom(normalized);
   notifyListeners(code, normalized);
   return normalized;
 }
 
-async function pushRoomToSupabase(stamped: RoomState): Promise<void> {
+function schedulePushToSupabase(code: string): void {
+  const normalized = code.toUpperCase();
+  if (!getSupabaseClient()) return;
+
+  dirtyPushes.add(normalized);
+  if (inFlightPushes.has(normalized)) {
+    // Current in-flight loop will automatically pick up the latest local state
+    // on its next iteration, coalescing intermediate snapshots and avoiding stale writes.
+    return;
+  }
+
+  void flushPushToSupabase(normalized);
+}
+
+async function flushPushToSupabase(code: string): Promise<void> {
   const supabase = getSupabaseClient();
   if (!supabase) return;
+
+  inFlightPushes.add(code);
   try {
-    await supabase.from("rooms").upsert(
-      {
-        code: stamped.code,
-        state: stamped,
-        updated_at: new Date(stamped.updatedAt).toISOString(),
-      },
-      { onConflict: "code" }
-    );
-  } catch {
-    // Keep local state resilient if offline
+    while (dirtyPushes.has(code)) {
+      dirtyPushes.delete(code);
+
+      const snapshot = loadRoom(code);
+      if (!snapshot) break;
+
+      try {
+        // Read-Merge-Write: fetch latest remote state before upserting so we never
+        // overwrite another player's answer/lie/vote or a phase transition.
+        const { data } = await supabase
+          .from("rooms")
+          .select("state")
+          .eq("code", code)
+          .maybeSingle();
+
+        // Re-read local state AFTER the async SELECT so any action dispatched
+        // while the SELECT was in-flight is never reverted by a stale snapshot!
+        const latestLocal = loadRoom(code) ?? snapshot;
+
+        let toWrite = latestLocal;
+        let shouldUpsert = true;
+
+        if (data?.state) {
+          const remoteState = { ...(data.state as RoomState), code };
+          const { state: merged, needsRePush, changedLocal } =
+            mergeConcurrentRoomState(latestLocal, remoteState);
+
+          if (changedLocal) {
+            persistLocalRoom(merged);
+            notifyListeners(code, merged);
+          }
+          toWrite = merged;
+
+          // Skip redundant upsert if remote already contains everything local has
+          if (!needsRePush) {
+            const prog = compareRoomProgress(latestLocal, remoteState);
+            if (prog < 0) {
+              shouldUpsert = false;
+            } else if (
+              prog === 0 &&
+              remoteState.updatedAt >= latestLocal.updatedAt
+            ) {
+              shouldUpsert = false;
+            }
+          }
+        }
+
+        if (shouldUpsert) {
+          const finalStamped: RoomState = {
+            ...toWrite,
+            code,
+            updatedAt: Math.max(toWrite.updatedAt, Date.now()),
+          };
+
+          await supabase.from("rooms").upsert(
+            {
+              code: finalStamped.code,
+              state: finalStamped,
+              updated_at: new Date(finalStamped.updatedAt).toISOString(),
+            },
+            { onConflict: "code" }
+          );
+
+          // Only update stored timestamp if local state did NOT advance while
+          // the upsert was in-flight (never overwrite a newer local phase!).
+          const afterUpsertLocal = loadRoom(code);
+          if (
+            !dirtyPushes.has(code) &&
+            (!afterUpsertLocal ||
+              compareRoomProgress(afterUpsertLocal, finalStamped) <= 0)
+          ) {
+            persistLocalRoom(finalStamped);
+          }
+        }
+      } catch {
+        // Keep local state resilient if offline
+      }
+    }
+  } finally {
+    inFlightPushes.delete(code);
   }
 }
 
 export async function fetchRoomRemote(code: string): Promise<RoomState | null> {
   const normalized = code.toUpperCase();
+  if (normalized === "0000") return null;
   const supabase = getSupabaseClient();
   if (!supabase) return loadRoom(normalized);
 
@@ -222,10 +336,12 @@ export function loadRoom(code: string): RoomState | null {
 }
 
 export function saveRoom(state: RoomState): RoomState {
+  const code = state.code.toUpperCase();
+  const prev = loadRoom(code);
   const stamped: RoomState = {
     ...state,
-    code: state.code.toUpperCase(),
-    updatedAt: Date.now(),
+    code,
+    updatedAt: Math.max(Date.now(), (prev?.updatedAt ?? 0) + 1),
   };
 
   if (typeof window !== "undefined") {
@@ -240,7 +356,7 @@ export function saveRoom(state: RoomState): RoomState {
     getChannel()?.postMessage({ code: stamped.code });
   }
   notifyListeners(stamped.code, stamped);
-  void pushRoomToSupabase(stamped);
+  schedulePushToSupabase(stamped.code);
   return stamped;
 }
 
@@ -254,6 +370,7 @@ export function subscribeRoom(code: string, listener: RoomListener): () => void 
   }
   set.add(listener);
   ensureRemoteChannel(normalized);
+  void syncRemotePromptHistory();
 
   return () => {
     set?.delete(listener);
@@ -346,10 +463,11 @@ export function createRoom(params: {
     code,
     createdAt: Date.now(),
     updatedAt: Date.now(),
+    matchGeneration: 0,
     status: "lobby",
     config: {
       ...params.config,
-      rounds: Math.max(2, params.config.rounds),
+      rounds: Math.max(1, params.config.rounds),
     },
     players,
     currentRound: 1,
@@ -359,6 +477,7 @@ export function createRoom(params: {
 
   saveRoom(room);
   setSavedPlayerId(code, hostId);
+  void syncRemotePromptHistory();
   return { room, hostId };
 }
 
@@ -509,9 +628,10 @@ export function startGame(code: string): RoomState | null {
 
   const base: RoomState = {
     ...room,
+    matchGeneration: (room.matchGeneration ?? 0) + 1,
     status: "playing",
     currentRound: 1,
-    usedPromptIds: [],
+    usedPromptIds: room.usedPromptIds ?? [],
     drinkPenalties: [],
     players: room.players.map((p) => ({ ...p, score: 0, lastRoundDelta: 0 })),
     quiplash: undefined,
@@ -607,9 +727,10 @@ export function returnToLobby(code: string): RoomState | null {
 
   return saveRoom({
     ...room,
+    matchGeneration: (room.matchGeneration ?? 0) + 1,
     status: "lobby",
     currentRound: 1,
-    usedPromptIds: [],
+    usedPromptIds: room.usedPromptIds ?? [],
     drinkPenalties: [],
     players: room.players.map((p) => ({ ...p, score: 0, lastRoundDelta: 0 })),
     quiplash: undefined,
@@ -653,7 +774,24 @@ export type GameAction =
   | { type: "drawful:draw"; artistId: string; imageDataUrl: string }
   | { type: "drawful:lie"; playerId: string; title: string }
   | { type: "drawful:vote"; voterId: string; optionId: string }
-  | { type: "drawful:advance" }
+  | {
+      type: "drawful:rate";
+      playerId: string;
+      drawingId: string;
+      rating: "like" | "dislike";
+    }
+  | {
+      type: "drawful:timeout";
+      expectedPhase?: string;
+      expectedRound?: number;
+      expectedDrawingIndex?: number;
+    }
+  | {
+      type: "drawful:advance";
+      expectedPhase?: string;
+      expectedRound?: number;
+      expectedDrawingIndex?: number;
+    }
   | { type: "pictionary:choose"; drawerId: string; difficulty: PictionaryDifficulty }
   | { type: "pictionary:canvas"; drawerId: string; canvasDataUrl: string }
   | { type: "pictionary:guess"; playerId: string; text: string }
@@ -722,8 +860,27 @@ export function dispatchGameAction(code: string, action: GameAction): RoomState 
     case "drawful:vote":
       next = submitDrawfulVote(room, action.voterId, action.optionId);
       break;
+    case "drawful:rate":
+      next = rateDrawfulDrawing(
+        room,
+        action.playerId,
+        action.drawingId,
+        action.rating
+      );
+      break;
+    case "drawful:timeout":
+      next = expireDrawfulPhase(room, {
+        expectedPhase: action.expectedPhase,
+        expectedRound: action.expectedRound,
+        expectedDrawingIndex: action.expectedDrawingIndex,
+      });
+      break;
     case "drawful:advance":
-      next = advanceDrawful(room);
+      next = advanceDrawful(room, {
+        expectedPhase: action.expectedPhase,
+        expectedRound: action.expectedRound,
+        expectedDrawingIndex: action.expectedDrawingIndex,
+      });
       break;
     case "pictionary:choose":
       next = choosePictionaryWord(room, action.drawerId, action.difficulty);
@@ -745,7 +902,8 @@ export function dispatchGameAction(code: string, action: GameAction): RoomState 
         next = simulateQuiplashBots(room, action.excludePlayerId);
       else if (room.config.gameId === "fibbage")
         next = simulateFibbageBots(room, action.excludePlayerId);
-      else if (room.config.gameId === "drawful") next = simulateDrawfulBots(room);
+      else if (room.config.gameId === "drawful")
+        next = simulateDrawfulBots(room, action.excludePlayerId);
       else if (room.config.gameId === "pictionary")
         next = simulatePictionaryBotAction(room);
       break;

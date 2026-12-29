@@ -861,12 +861,12 @@ export function playEvilLaugh() {
       endFreq: 36,
       duration: 0.55,
       type: "sine",
-      gain: 0.28,
+      gain: 0.18,
       delay: 0,
       filterFreq: 320,
     });
-    noiseBurst(0.14, 0.16, 0.0, 2600);
-    noiseBurst(0.65, 0.11, 0.06, 420);
+    noiseBurst(0.14, 0.1, 0.0, 2600);
+    noiseBurst(0.65, 0.07, 0.06, 420);
 
     // 2. Dark gothic diminished villain organ/brass stab (D3 - F3 - Ab3 - B3 - D4)
     const villainChord = [146.83, 174.61, 207.65, 246.94, 293.66];
@@ -875,7 +875,7 @@ export function playEvilLaugh() {
         freq: f,
         duration: 0.75,
         type: idx < 2 ? "sawtooth" : "triangle",
-        gain: idx < 2 ? 0.065 : 0.055,
+        gain: idx < 2 ? 0.045 : 0.04,
         delay: 0.02,
         filterFreq: 1550,
         detune: idx % 2 === 0 ? -7 : 7,
@@ -885,7 +885,7 @@ export function playEvilLaugh() {
     // 3. Real theatrical villain evil laugh ("MWAHAHAHAHAHA!") with subtle hall echo
     playSample("/sfx/evil-laugh.mp3", {
       delay: 0.24,
-      gain: 0.92,
+      gain: 0.34,
       reverb: true,
       onFallback: () => withAwardBus(playEvilLaughSynthFallback),
     });
