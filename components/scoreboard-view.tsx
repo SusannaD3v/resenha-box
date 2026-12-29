@@ -65,7 +65,8 @@ export function ScoreboardView({
       )}
 
       <div className="flex flex-col gap-2">
-        {sorted.map((player, index) => {
+        {(isFinal ? sorted.slice(1) : sorted).map((player, idx) => {
+          const index = isFinal ? idx + 1 : idx;
           const penalty = drinkPenalties.find(
             (pen) => pen.playerId === player.id
           );

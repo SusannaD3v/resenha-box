@@ -70,6 +70,7 @@ export const GAME_META: Record<
     subtitle: string;
     shortRule: string;
     supportsCategory: boolean;
+    supportsIntensity: boolean;
     badge: string;
   }
 > = {
@@ -79,6 +80,7 @@ export const GAME_META: Record<
     subtitle: "Batalha de Respostas",
     shortRule: "Duelos 1v1 com pareamento circular. A sala vota na resposta mais criativa.",
     supportsCategory: false,
+    supportsIntensity: true,
     badge: "1v1",
   },
   fibbage: {
@@ -87,6 +89,7 @@ export const GAME_META: Record<
     subtitle: "Jogo do Blefe",
     shortRule: "Invente uma mentira convincente, engane a mesa e acerte a verdade.",
     supportsCategory: true,
+    supportsIntensity: true,
     badge: "Blefe",
   },
   drawful: {
@@ -95,6 +98,7 @@ export const GAME_META: Record<
     subtitle: "Desenho & Blefe",
     shortRule: "Desenhe sem borracha, crie títulos falsos pros rabiscos e ache o original.",
     supportsCategory: false,
+    supportsIntensity: false,
     badge: "Caos",
   },
   pictionary: {
@@ -103,6 +107,7 @@ export const GAME_META: Record<
     subtitle: "Adivinhe o Desenho",
     shortRule: "Escolha Fácil (+1), Média (+2) ou Difícil (+3). Quem acertar primeiro leva.",
     supportsCategory: false,
+    supportsIntensity: true,
     badge: "60s",
   },
 };

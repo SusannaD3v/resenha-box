@@ -3,108 +3,2454 @@
     "id": "d-01",
     "category": "classico",
     "level": "leve",
-    "prompt": "Capivara tomando café expresso"
+    "prompt": "Capivara tomando café"
   },
   {
     "id": "d-02",
     "category": "classico",
     "level": "leve",
-    "prompt": "Pombo assaltando uma padaria"
+    "prompt": "Cachorro andando de skate"
   },
   {
     "id": "d-03",
     "category": "classico",
     "level": "leve",
-    "prompt": "Gato trabalhando de home office"
+    "prompt": "Gato tomando banho"
   },
   {
     "id": "d-04",
     "category": "classico",
     "level": "leve",
-    "prompt": "Cachorro caramelo pilotando moto"
+    "prompt": "Pombo roubando coxinha"
   },
   {
     "id": "d-05",
     "category": "classico",
     "level": "leve",
-    "prompt": "Churrasco pegando fogo na varanda"
+    "prompt": "Sapo comendo pizza"
   },
   {
     "id": "d-06",
     "category": "classico",
     "level": "leve",
-    "prompt": "Alienígena pedindo iFood"
+    "prompt": "Tubarão de óculos escuros"
   },
   {
     "id": "d-07",
     "category": "classico",
-    "level": "acido",
-    "prompt": "Ressaca destruindo a alma às 10h"
+    "level": "leve",
+    "prompt": "Polvo tocando bateria"
   },
   {
     "id": "d-08",
     "category": "classico",
-    "level": "acido",
-    "prompt": "{{jogador}} chorando no banheiro da balada"
+    "level": "leve",
+    "prompt": "Vampiro no dentista"
   },
   {
     "id": "d-09",
     "category": "classico",
-    "level": "acido",
-    "prompt": "Date que deu muito errado"
+    "level": "leve",
+    "prompt": "Fantasma com medo de barata"
   },
   {
     "id": "d-10",
     "category": "classico",
-    "level": "acido",
-    "prompt": "Mandando mensagem pro ex bêbado"
+    "level": "leve",
+    "prompt": "Dinossauro tentando bater palma"
   },
   {
     "id": "d-11",
     "category": "classico",
-    "level": "acido",
-    "prompt": "Boleto perseguindo {{jogador}}"
+    "level": "leve",
+    "prompt": "Pinguim na praia"
   },
   {
     "id": "d-12",
     "category": "classico",
-    "level": "acido",
-    "prompt": "Open bar acabando meia-noite"
+    "level": "leve",
+    "prompt": "Alienígena comendo pão de queijo"
   },
   {
     "id": "d-13",
     "category": "classico",
-    "level": "sem-filtro",
-    "prompt": "Caminhada da vergonha domingo de manhã"
+    "level": "leve",
+    "prompt": "Galinha atravessando a rua"
   },
   {
     "id": "d-14",
     "category": "classico",
-    "level": "sem-filtro",
-    "prompt": "Flagra dos pais no sofá"
+    "level": "leve",
+    "prompt": "Urso pescando um chinelo"
   },
   {
     "id": "d-15",
     "category": "classico",
-    "level": "sem-filtro",
-    "prompt": "Motel com espelho no teto"
+    "level": "leve",
+    "prompt": "Cobra usando gravata"
   },
   {
     "id": "d-16",
     "category": "classico",
-    "level": "sem-filtro",
-    "prompt": "Beijo triplo fora de controle"
+    "level": "leve",
+    "prompt": "Robô chorando na chuva"
   },
   {
     "id": "d-17",
     "category": "classico",
-    "level": "sem-filtro",
-    "prompt": "Nude enviado no grupo errado"
+    "level": "leve",
+    "prompt": "Macaco tirando selfie"
   },
   {
     "id": "d-18",
     "category": "classico",
+    "level": "leve",
+    "prompt": "Jacaré de boia na piscina"
+  },
+  {
+    "id": "d-19",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Tartaruga apostando corrida"
+  },
+  {
+    "id": "d-20",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Múmia enrolada no papel higiênico"
+  },
+  {
+    "id": "d-21",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Bruxa de patinete"
+  },
+  {
+    "id": "d-22",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Peixe andando de bicicleta"
+  },
+  {
+    "id": "d-23",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Sereia comendo sushi"
+  },
+  {
+    "id": "d-24",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Papagaio cantando no microfone"
+  },
+  {
+    "id": "d-25",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Abacaxi de chapéu"
+  },
+  {
+    "id": "d-26",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Gato derrubando copo da mesa"
+  },
+  {
+    "id": "d-27",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cachorro comendo o caderno"
+  },
+  {
+    "id": "d-28",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Formiga carregando um bolo"
+  },
+  {
+    "id": "d-29",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Elefante em cima de um banquinho"
+  },
+  {
+    "id": "d-30",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Astronauta fazendo churrasco"
+  },
+  {
+    "id": "d-31",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Barata voadora no banheiro"
+  },
+  {
+    "id": "d-32",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Chinelo voando na cara"
+  },
+  {
+    "id": "d-33",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Churrasco pegando fogo"
+  },
+  {
+    "id": "d-34",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Pisar no cocô de cachorro"
+  },
+  {
+    "id": "d-35",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Celular caindo na privada"
+  },
+  {
+    "id": "d-36",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Boleto gigante correndo atrás"
+  },
+  {
+    "id": "d-37",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Chuveiro dando choque"
+  },
+  {
+    "id": "d-38",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Mosquito zumbindo no ouvido"
+  },
+  {
+    "id": "d-39",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Café derramado no notebook"
+  },
+  {
+    "id": "d-40",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Vomitando no balde"
+  },
+  {
+    "id": "d-41",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Dormindo em pé no ônibus"
+  },
+  {
+    "id": "d-42",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Guarda-chuva virando ao contrário"
+  },
+  {
+    "id": "d-43",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Cair de bicicleta na poça"
+  },
+  {
+    "id": "d-44",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Pipoca queimada no micro-ondas"
+  },
+  {
+    "id": "d-45",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Gato arranhando o sofá"
+  },
+  {
+    "id": "d-46",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Bater o mindinho na quina"
+  },
+  {
+    "id": "d-47",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Queimar a língua no pastel"
+  },
+  {
+    "id": "d-48",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Dentista com broca gigante"
+  },
+  {
+    "id": "d-49",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Cachorro correndo atrás do motoboy"
+  },
+  {
+    "id": "d-50",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Bêbado abraçando o poste"
+  },
+  {
+    "id": "d-51",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Copo quebrado na festa"
+  },
+  {
+    "id": "d-52",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Panela de pressão explodindo"
+  },
+  {
+    "id": "d-53",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Balança explodindo"
+  },
+  {
+    "id": "d-54",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Despertador jogado pela janela"
+  },
+  {
+    "id": "d-55",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Cadeira quebrando ao sentar"
+  },
+  {
+    "id": "d-56",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Pneu furado na chuva"
+  },
+  {
+    "id": "d-57",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Susto com aranha no teto"
+  },
+  {
+    "id": "d-58",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Briga pelo ventilador"
+  },
+  {
+    "id": "d-59",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Cabelo pegando fogo na vela"
+  },
+  {
+    "id": "d-60",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Dormir com a cara no prato"
+  },
+  {
+    "id": "d-61",
+    "category": "classico",
     "level": "sem-filtro",
-    "prompt": "{{jogador}} fugindo pela janela de cueca"
+    "prompt": "Fugindo pela janela de cueca"
+  },
+  {
+    "id": "d-62",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Espelho no teto do motel"
+  },
+  {
+    "id": "d-63",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Algema presa na cama"
+  },
+  {
+    "id": "d-64",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Beijo triplo"
+  },
+  {
+    "id": "d-65",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Banho a dois apertado"
+  },
+  {
+    "id": "d-66",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Biquíni caindo na onda"
+  },
+  {
+    "id": "d-67",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Dançando no pole dance"
+  },
+  {
+    "id": "d-68",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Chupão gigante no pescoço"
+  },
+  {
+    "id": "d-69",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Cama quebrando no meio"
+  },
+  {
+    "id": "d-70",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Mão boba no elevador"
+  },
+  {
+    "id": "d-71",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Sutiã pendurado no abajur"
+  },
+  {
+    "id": "d-72",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Piscina sem roupa"
+  },
+  {
+    "id": "d-73",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Chicote na mão"
+  },
+  {
+    "id": "d-74",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Flagra no sofá"
+  },
+  {
+    "id": "d-75",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Lingerie no varal"
+  },
+  {
+    "id": "d-76",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Camisinha estourada"
+  },
+  {
+    "id": "d-77",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Tomando shot no umbigo"
+  },
+  {
+    "id": "d-78",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Beijo errando a boca no escuro"
+  },
+  {
+    "id": "d-79",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Calcinha esquecida no carro"
+  },
+  {
+    "id": "d-80",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Banheira cheia de espuma"
+  },
+  {
+    "id": "d-81",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Pelado trancado pra fora"
+  },
+  {
+    "id": "d-82",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Venda nos olhos na cama"
+  },
+  {
+    "id": "d-83",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Tatuagem no bumbum"
+  },
+  {
+    "id": "d-84",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Um rasgo na cueca"
+  },
+  {
+    "id": "d-85",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Dança no colo"
+  },
+  {
+    "id": "d-86",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Marca de batom na camisa"
+  },
+  {
+    "id": "d-87",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Casal no banco de trás"
+  },
+  {
+    "id": "d-88",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Gelo passando nas costas"
+  },
+  {
+    "id": "d-89",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Mordida na orelha"
+  },
+  {
+    "id": "d-90",
+    "category": "classico",
+    "level": "sem-filtro",
+    "prompt": "Acordar sem roupa na praia"
+  },
+  {
+    "id": "d-91",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cadeiras apaixonadas"
+  },
+  {
+    "id": "d-92",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Dinossauro machucado"
+  },
+  {
+    "id": "d-93",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Mulher fazendo escova"
+  },
+  {
+    "id": "d-94",
+    "category": "classico",
+    "level": "acido",
+    "prompt": "Pais que não deixam você sair"
+  },
+  {
+    "id": "d-95",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Geladeira com frio"
+  },
+  {
+    "id": "d-96",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Banana triste"
+  },
+  {
+    "id": "d-97",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Semáforo confuso"
+  },
+  {
+    "id": "d-98",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Nuvem fazendo xixi"
+  },
+  {
+    "id": "d-99",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Sol passando protetor solar"
+  },
+  {
+    "id": "d-100",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pão de forma tomando sol"
+  },
+  {
+    "id": "d-101",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cama com insônia"
+  },
+  {
+    "id": "d-102",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Escova de dente careca"
+  },
+  {
+    "id": "d-103",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Lâmpada com medo do escuro"
+  },
+  {
+    "id": "d-104",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cacto querendo abraço"
+  },
+  {
+    "id": "d-105",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Vassoura preguiçosa"
+  },
+  {
+    "id": "d-106",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Bolo de aniversário com raiva"
+  },
+  {
+    "id": "d-107",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Relógio atrasado correndo"
+  },
+  {
+    "id": "d-108",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Tênis brigando com o outro pé"
+  },
+  {
+    "id": "d-109",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Garfo com inveja da colher"
+  },
+  {
+    "id": "d-110",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Sofá com dor nas costas"
+  },
+  {
+    "id": "d-111",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Coxinha com medo de ser mordida"
+  },
+  {
+    "id": "d-112",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Xícara de café com sono"
+  },
+  {
+    "id": "d-113",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Travesseiro chorando"
+  },
+  {
+    "id": "d-114",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Micro-ondas apaixonado pela geladeira"
+  },
+  {
+    "id": "d-115",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Meia procurando o par"
+  },
+  {
+    "id": "d-116",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Chinelo arrebentado pedindo socorro"
+  },
+  {
+    "id": "d-117",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Televisão assistindo gente"
+  },
+  {
+    "id": "d-118",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cebola chorando por si mesma"
+  },
+  {
+    "id": "d-119",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pão de queijo musculoso"
+  },
+  {
+    "id": "d-120",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Espelho com vergonha"
+  },
+  {
+    "id": "d-121",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Ventilador com calor"
+  },
+  {
+    "id": "d-122",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Guarda-chuva com medo de água"
+  },
+  {
+    "id": "d-123",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Vela com medo de fogo"
+  },
+  {
+    "id": "d-124",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Bateria no 1% pedindo ajuda"
+  },
+  {
+    "id": "d-125",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Celular com a tela rachada chorando"
+  },
+  {
+    "id": "d-126",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Escada com medo de altura"
+  },
+  {
+    "id": "d-127",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Faca e garfo brigando"
+  },
+  {
+    "id": "d-128",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Panela de feijão fofocando"
+  },
+  {
+    "id": "d-129",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Sorvete derretendo no sol"
+  },
+  {
+    "id": "d-130",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Tomate vermelho de vergonha"
+  },
+  {
+    "id": "d-131",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Batata frita fugindo do ketchup"
+  },
+  {
+    "id": "d-132",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Ovo estrelado bravo"
+  },
+  {
+    "id": "d-133",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pudim tremendo de medo"
+  },
+  {
+    "id": "d-134",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pizza sem uma fatia triste"
+  },
+  {
+    "id": "d-135",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Hambúrguer fazendo academia"
+  },
+  {
+    "id": "d-136",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cerveja quente chorando"
+  },
+  {
+    "id": "d-137",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Copo vazio depressivo"
+  },
+  {
+    "id": "d-138",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Vaso de planta com sede"
+  },
+  {
+    "id": "d-139",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cadeira de plástico quebrando a perna"
+  },
+  {
+    "id": "d-140",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Mesa com uma perna bamba"
+  },
+  {
+    "id": "d-141",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cama elástica com preguiça"
+  },
+  {
+    "id": "d-142",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Relógio de parede tonto"
+  },
+  {
+    "id": "d-143",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Óculos sem lente confuso"
+  },
+  {
+    "id": "d-144",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Tesoura cortando o próprio cabelo"
+  },
+  {
+    "id": "d-145",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Lápis com medo do apontador"
+  },
+  {
+    "id": "d-146",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Borracha apagando a si mesma"
+  },
+  {
+    "id": "d-147",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Livro dormindo aberto"
+  },
+  {
+    "id": "d-148",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Mochila pesada demais"
+  },
+  {
+    "id": "d-149",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Chave presa na fechadura"
+  },
+  {
+    "id": "d-150",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Porta batendo com raiva"
+  },
+  {
+    "id": "d-151",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Janela espiando o vizinho"
+  },
+  {
+    "id": "d-152",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Vaso sanitário assustado"
+  },
+  {
+    "id": "d-153",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Papel higiênico acabando"
+  },
+  {
+    "id": "d-154",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Sabonete escorregando no ralo"
+  },
+  {
+    "id": "d-155",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Toalha molhada na cama"
+  },
+  {
+    "id": "d-156",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Ferro de passar nervoso"
+  },
+  {
+    "id": "d-157",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Máquina de lavar vomitando espuma"
+  },
+  {
+    "id": "d-158",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Liquidificador dançando"
+  },
+  {
+    "id": "d-159",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Torradeira tomando susto"
+  },
+  {
+    "id": "d-160",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Bola murcha triste"
+  },
+  {
+    "id": "d-161",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Violão com a corda estourada"
+  },
+  {
+    "id": "d-162",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Fone de ouvido todo embolado"
+  },
+  {
+    "id": "d-163",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Carregador que só funciona torto"
+  },
+  {
+    "id": "d-164",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pilha fraca no controle remoto"
+  },
+  {
+    "id": "d-165",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Bexiga com medo de alfinete"
+  },
+  {
+    "id": "d-166",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Velinha de bolo que não apaga"
+  },
+  {
+    "id": "d-167",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Brigadeiro rolando da mesa"
+  },
+  {
+    "id": "d-168",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pastel só de vento"
+  },
+  {
+    "id": "d-169",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Miojo queimado na panela"
+  },
+  {
+    "id": "d-170",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Gato preso dentro de uma caixa"
+  },
+  {
+    "id": "d-171",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cachorro com cone da vergonha"
+  },
+  {
+    "id": "d-172",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pato de galochas na chuva"
+  },
+  {
+    "id": "d-173",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Girafa com dor de garganta"
+  },
+  {
+    "id": "d-174",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pinguim escorregando no gelo"
+  },
+  {
+    "id": "d-175",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Tubarão com medo de agulha"
+  },
+  {
+    "id": "d-176",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Polvo tentando vestir camisa"
+  },
+  {
+    "id": "d-177",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Sapo beijando uma princesa"
+  },
+  {
+    "id": "d-178",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Galinha chocando uma bola"
+  },
+  {
+    "id": "d-179",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Vaca voando de balão"
+  },
+  {
+    "id": "d-180",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Porco tomando banho de lama"
+  },
+  {
+    "id": "d-181",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Ovelha cortando o cabelo"
+  },
+  {
+    "id": "d-182",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cavalo usando tênis"
+  },
+  {
+    "id": "d-183",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Canguru perdendo o filhote"
+  },
+  {
+    "id": "d-184",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Preguiça chegando atrasada"
+  },
+  {
+    "id": "d-185",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Coruja tomando energético"
+  },
+  {
+    "id": "d-186",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Flamingo perdendo o equilíbrio"
+  },
+  {
+    "id": "d-187",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Avestruz com a cabeça na areia"
+  },
+  {
+    "id": "d-188",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Camelo tomando água de canudinho"
+  },
+  {
+    "id": "d-189",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Hipopótamo na banheira pequena"
+  },
+  {
+    "id": "d-190",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Rinoceronte de patins"
+  },
+  {
+    "id": "d-191",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Zebra sem listras"
+  },
+  {
+    "id": "d-192",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Leão com cabelo bagunçado"
+  },
+  {
+    "id": "d-193",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Tigre com medo de rato"
+  },
+  {
+    "id": "d-194",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Rato carregando um queijo gigante"
+  },
+  {
+    "id": "d-195",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Hamster voando da rodinha"
+  },
+  {
+    "id": "d-196",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Coelho tirando mágico da cartola"
+  },
+  {
+    "id": "d-197",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Esquilo esquecendo onde guardou a noz"
+  },
+  {
+    "id": "d-198",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Castor derrubando a árvore errada"
+  },
+  {
+    "id": "d-199",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Guaxinim revirando o lixo"
+  },
+  {
+    "id": "d-200",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Raposa de óculos lendo jornal"
+  },
+  {
+    "id": "d-201",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Lobo soprando vela de aniversário"
+  },
+  {
+    "id": "d-202",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Urso dormindo no sofá"
+  },
+  {
+    "id": "d-203",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Panda rolando escada abaixo"
+  },
+  {
+    "id": "d-204",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Macaco descascando banana com o pé"
+  },
+  {
+    "id": "d-205",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Gorila tocando piano"
+  },
+  {
+    "id": "d-206",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Tucano tomando sorvete"
+  },
+  {
+    "id": "d-207",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pombo fazendo cocô no carro"
+  },
+  {
+    "id": "d-208",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Gaivota roubando batata frita"
+  },
+  {
+    "id": "d-209",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Corvo roubando um anel"
+  },
+  {
+    "id": "d-210",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Arara gritando no ouvido"
+  },
+  {
+    "id": "d-211",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pato bravo correndo atrás de alguém"
+  },
+  {
+    "id": "d-212",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cisne fazendo pose"
+  },
+  {
+    "id": "d-213",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Caranguejo segurando uma faca"
+  },
+  {
+    "id": "d-214",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Lagosta fugindo da panela"
+  },
+  {
+    "id": "d-215",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Água-viva dando choque"
+  },
+  {
+    "id": "d-216",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Baleia engolindo um barco"
+  },
+  {
+    "id": "d-217",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Golfinho jogando vôlei"
+  },
+  {
+    "id": "d-218",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Peixe dourado pulando do aquário"
+  },
+  {
+    "id": "d-219",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Tartaruga de cabeça pra baixo"
+  },
+  {
+    "id": "d-220",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Camaleão tentando se esconder"
+  },
+  {
+    "id": "d-221",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Lagartixa perdendo o rabo"
+  },
+  {
+    "id": "d-222",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cobra engolindo um abacaxi"
+  },
+  {
+    "id": "d-223",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Aranha fazendo tricô"
+  },
+  {
+    "id": "d-224",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Abelha gorda demais pra voar"
+  },
+  {
+    "id": "d-225",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Borboleta levantando peso"
+  },
+  {
+    "id": "d-226",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Caracol com foguete nas costas"
+  },
+  {
+    "id": "d-227",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Minhoca usando chapéu"
+  },
+  {
+    "id": "d-228",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Grilo tocando violino"
+  },
+  {
+    "id": "d-229",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Barata fingindo de morta"
+  },
+  {
+    "id": "d-230",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cortar a própria franja torto"
+  },
+  {
+    "id": "d-231",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Escorregar na casca de banana"
+  },
+  {
+    "id": "d-232",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Prender o dedo na porta"
+  },
+  {
+    "id": "d-233",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Derrubar sorvete no chão"
+  },
+  {
+    "id": "d-234",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Chorar cortando cebola"
+  },
+  {
+    "id": "d-235",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Engasgar bebendo água"
+  },
+  {
+    "id": "d-236",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pisar no Lego descalço"
+  },
+  {
+    "id": "d-237",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Bater a cabeça no armário"
+  },
+  {
+    "id": "d-238",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Queimar a mão na forma quente"
+  },
+  {
+    "id": "d-239",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Esquecer a toalha fora do box"
+  },
+  {
+    "id": "d-240",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Acabar a água ensaboado"
+  },
+  {
+    "id": "d-241",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Tropeçar na calçada na frente de todos"
+  },
+  {
+    "id": "d-242",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Abrir o guarda-chuva dentro de casa"
+  },
+  {
+    "id": "d-243",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cair da rede"
+  },
+  {
+    "id": "d-244",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Ficar preso na porta giratória"
+  },
+  {
+    "id": "d-245",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Perder o chinelo na enxurrada"
+  },
+  {
+    "id": "d-246",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Tentar matar pernilongo no escuro"
+  },
+  {
+    "id": "d-247",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Sujar a camisa branca de molho"
+  },
+  {
+    "id": "d-248",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Deixar o leite ferver e transbordar"
+  },
+  {
+    "id": "d-249",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Derrubar o prato de comida inteiro"
+  },
+  {
+    "id": "d-250",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Colocar sal no café sem querer"
+  },
+  {
+    "id": "d-251",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Morder a própria língua"
+  },
+  {
+    "id": "d-252",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Espirro gigante com a boca cheia"
+  },
+  {
+    "id": "d-253",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Dormir no ombro de um estranho"
+  },
+  {
+    "id": "d-254",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Acordar com o cabelo em pé"
+  },
+  {
+    "id": "d-255",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Tentar abrir pote de palmito duro"
+  },
+  {
+    "id": "d-256",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Empurrar porta escrita puxe"
+  },
+  {
+    "id": "d-257",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Acenar pra quem não era com você"
+  },
+  {
+    "id": "d-258",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cair da cadeira balançando"
+  },
+  {
+    "id": "d-259",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Rasgar a calça ao agachar"
+  },
+  {
+    "id": "d-260",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Quebrar o salto no meio da rua"
+  },
+  {
+    "id": "d-261",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Ficar com comida presa no dente"
+  },
+  {
+    "id": "d-262",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Lavar louça com a manga molhada"
+  },
+  {
+    "id": "d-263",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Esquecer a chave dentro de casa"
+  },
+  {
+    "id": "d-264",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Subir na balança depois do rodízio"
+  },
+  {
+    "id": "d-265",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Fazer abdominal morrendo"
+  },
+  {
+    "id": "d-266",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Correr pra pegar o ônibus e perder"
+  },
+  {
+    "id": "d-267",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pegar chuva sem guarda-chuva"
+  },
+  {
+    "id": "d-268",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Ficar preso no elevador"
+  },
+  {
+    "id": "d-269",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Atravessar a rua correndo"
+  },
+  {
+    "id": "d-270",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pintar a unha e borrar na hora"
+  },
+  {
+    "id": "d-271",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Passar rímel e espetar o olho"
+  },
+  {
+    "id": "d-272",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Fazer a barba e cortar o queixo"
+  },
+  {
+    "id": "d-273",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Tirar foto de olho fechado"
+  },
+  {
+    "id": "d-274",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Celular caindo na cara deitado"
+  },
+  {
+    "id": "d-275",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Dormir no sofá com a TV ligada"
+  },
+  {
+    "id": "d-276",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Comer escondido de madrugada"
+  },
+  {
+    "id": "d-277",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Fugir da injeção no posto"
+  },
+  {
+    "id": "d-278",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Gritar de medo na montanha-russa"
+  },
+  {
+    "id": "d-279",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cair da prancha de surf"
+  },
+  {
+    "id": "d-280",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Levar bolada na cara"
+  },
+  {
+    "id": "d-281",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Chutar o ar e cair no futebol"
+  },
+  {
+    "id": "d-282",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Queimar na praia com marca de chinelo"
+  },
+  {
+    "id": "d-283",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Areia entrando no sanduíche"
+  },
+  {
+    "id": "d-284",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Soltar pipa e enroscar no fio"
+  },
+  {
+    "id": "d-285",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Criança fazendo birra no mercado"
+  },
+  {
+    "id": "d-286",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Mãe chamando pelo nome completo"
+  },
+  {
+    "id": "d-287",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Vó dando comida demais"
+  },
+  {
+    "id": "d-288",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Vizinho furando a parede domingo cedo"
+  },
+  {
+    "id": "d-289",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cachorro fugindo pelo portão aberto"
+  },
+  {
+    "id": "d-290",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Vampiro queimando no sol da praia"
+  },
+  {
+    "id": "d-291",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Lobisomem tomando banho no pet shop"
+  },
+  {
+    "id": "d-292",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Zumbi comendo salada"
+  },
+  {
+    "id": "d-293",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Fantasma passando roupa"
+  },
+  {
+    "id": "d-294",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Bruxa errando a poção"
+  },
+  {
+    "id": "d-295",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Dragão assando marshmallow"
+  },
+  {
+    "id": "d-296",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Unicórnio preso no trânsito"
+  },
+  {
+    "id": "d-297",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Sereia pegando ônibus"
+  },
+  {
+    "id": "d-298",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Fada com a varinha quebrada"
+  },
+  {
+    "id": "d-299",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Duende perdendo o pote de ouro"
+  },
+  {
+    "id": "d-300",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Gênio entalado na lâmpada"
+  },
+  {
+    "id": "d-301",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Múmia tropeçando na faixa"
+  },
+  {
+    "id": "d-302",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Esqueleto tomando leite"
+  },
+  {
+    "id": "d-303",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Frankenstein levando choque na tomada"
+  },
+  {
+    "id": "d-304",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Monstro embaixo da cama com medo"
+  },
+  {
+    "id": "d-305",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Palhaço triste no ônibus"
+  },
+  {
+    "id": "d-306",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pirata perdendo a perna de pau"
+  },
+  {
+    "id": "d-307",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cavaleiro preso na armadura"
+  },
+  {
+    "id": "d-308",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Mago esquecendo a magia"
+  },
+  {
+    "id": "d-309",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Princesa matando barata"
+  },
+  {
+    "id": "d-310",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Rei sentado na privada"
+  },
+  {
+    "id": "d-311",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Super-herói com a capa presa na porta"
+  },
+  {
+    "id": "d-312",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Ninja tropeçando no tapete"
+  },
+  {
+    "id": "d-313",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Alienígena abduzindo uma vaca"
+  },
+  {
+    "id": "d-314",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Disco voador rebocado"
+  },
+  {
+    "id": "d-315",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Astronauta perdendo o capacete"
+  },
+  {
+    "id": "d-316",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Robô aprendendo a nadar"
+  },
+  {
+    "id": "d-317",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Ciborgue sem bateria"
+  },
+  {
+    "id": "d-318",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Papai Noel preso na chaminé"
+  },
+  {
+    "id": "d-319",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Coelhinho da Páscoa comendo o ovo"
+  },
+  {
+    "id": "d-320",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cupido errando a flecha"
+  },
+  {
+    "id": "d-321",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Anjo com a asa torta"
+  },
+  {
+    "id": "d-322",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Diabinho fazendo brigadeiro"
+  },
+  {
+    "id": "d-323",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Morte jogando xadrez"
+  },
+  {
+    "id": "d-324",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Saci perdendo o gorro"
+  },
+  {
+    "id": "d-325",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cuca fazendo skincare"
+  },
+  {
+    "id": "d-326",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Boto cor-de-rosa de chapéu"
+  },
+  {
+    "id": "d-327",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Curupira deixando pegada errada"
+  },
+  {
+    "id": "d-328",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Medusa tentando pentear o cabelo"
+  },
+  {
+    "id": "d-329",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Centauro comprando calça"
+  },
+  {
+    "id": "d-330",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Minotauro perdido no mercado"
+  },
+  {
+    "id": "d-331",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Ciclope usando óculos"
+  },
+  {
+    "id": "d-332",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pé Grande fazendo depilação"
+  },
+  {
+    "id": "d-333",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Monstro do Lago Ness de boia"
+  },
+  {
+    "id": "d-334",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Espantalho com medo de corvo"
+  },
+  {
+    "id": "d-335",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Karaokê desafinado no talo"
+  },
+  {
+    "id": "d-336",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Bêbado tentando abrir a porta"
+  },
+  {
+    "id": "d-337",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Dançando em cima da mesa"
+  },
+  {
+    "id": "d-338",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Furar o barril de chopp"
+  },
+  {
+    "id": "d-339",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Virar shot fazendo careta"
+  },
+  {
+    "id": "d-340",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Dormir no banheiro da festa"
+  },
+  {
+    "id": "d-341",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Derrubar cerveja no amigo"
+  },
+  {
+    "id": "d-342",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Brinde que quebrou o copo"
+  },
+  {
+    "id": "d-343",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Casal brigando no restaurante"
+  },
+  {
+    "id": "d-344",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pedido de casamento com o anel caindo"
+  },
+  {
+    "id": "d-345",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Jantar à luz de velas pegando fogo"
+  },
+  {
+    "id": "d-346",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Levar bolo no encontro"
+  },
+  {
+    "id": "d-347",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Beijo debaixo da chuva"
+  },
+  {
+    "id": "d-348",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Abraço apertado demais"
+  },
+  {
+    "id": "d-349",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Segurar vela pro casal"
+  },
+  {
+    "id": "d-350",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Stalkear o ex de binóculo"
+  },
+  {
+    "id": "d-351",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Celular jogado na parede"
+  },
+  {
+    "id": "d-352",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Coração partido colado com fita"
+  },
+  {
+    "id": "d-353",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Mandando beijo pela janela"
+  },
+  {
+    "id": "d-354",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Esconder o amante no armário"
+  },
+  {
+    "id": "d-355",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Sair de fininho de manhã"
+  },
+  {
+    "id": "d-356",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Calça abaixada na hora errada"
+  },
+  {
+    "id": "d-357",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Toalha caindo na frente da visita"
+  },
+  {
+    "id": "d-358",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Espiar pelo buraco da fechadura"
+  },
+  {
+    "id": "d-359",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Trocar de roupa dentro do carro"
+  },
+  {
+    "id": "d-360",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Zíper emperrado na hora H"
+  },
+  {
+    "id": "d-361",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Bater a cabeça na cabeceira"
+  },
+  {
+    "id": "d-362",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Câimbra no meio do amor"
+  },
+  {
+    "id": "d-363",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Gato olhando o casal na cama"
+  },
+  {
+    "id": "d-364",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Vizinho ouvindo tudo com copo na parede"
+  },
+  {
+    "id": "d-365",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pétalas de rosa na cama"
+  },
+  {
+    "id": "d-366",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Massagem com óleo escorregadio"
+  },
+  {
+    "id": "d-367",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Chantilly no corpo"
+  },
+  {
+    "id": "d-368",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Morango com chocolate na boca"
+  },
+  {
+    "id": "d-369",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Algemas sem a chave"
+  },
+  {
+    "id": "d-370",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Fantasias no guarda-roupa"
+  },
+  {
+    "id": "d-371",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Salto alto jogado no chão"
+  },
+  {
+    "id": "d-372",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Trilha de roupas até o quarto"
+  },
+  {
+    "id": "d-373",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Luz vermelha no quarto"
+  },
+  {
+    "id": "d-374",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Banho de champanhe"
+  },
+  {
+    "id": "d-375",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Tatuagem com o nome do ex riscado"
+  },
+  {
+    "id": "d-376",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Biquíni fio dental na praia"
+  },
+  {
+    "id": "d-377",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Sunga apertada demais"
+  },
+  {
+    "id": "d-378",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Marca de biquíni queimada"
+  },
+  {
+    "id": "d-379",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Beijo no pescoço arrepiando"
+  },
+  {
+    "id": "d-380",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Árvore correndo atrás de lenhador"
+  },
+  {
+    "id": "d-381",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Nuvem chorando arco-íris"
+  },
+  {
+    "id": "d-382",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Lua usando pijama"
+  },
+  {
+    "id": "d-383",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Estrela cadente caindo no quintal"
+  },
+  {
+    "id": "d-384",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Montanha espirrando neve"
+  },
+  {
+    "id": "d-385",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Vulcão arrotando lava"
+  },
+  {
+    "id": "d-386",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Tornado comendo uma casa"
+  },
+  {
+    "id": "d-387",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Ilha deserta com um coqueiro só"
+  },
+  {
+    "id": "d-388",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cérebro fugindo da cabeça"
+  },
+  {
+    "id": "d-389",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Olho saltando pra fora"
+  },
+  {
+    "id": "d-390",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Coração pulando pela boca"
+  },
+  {
+    "id": "d-391",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Nariz crescendo de mentira"
+  },
+  {
+    "id": "d-392",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Orelha pegando fogo"
+  },
+  {
+    "id": "d-393",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Dente fugindo da boca"
+  },
+  {
+    "id": "d-394",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Pé grande demais pro sapato"
+  },
+  {
+    "id": "d-395",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Cabeça nas nuvens"
+  },
+  {
+    "id": "d-396",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Dinheiro criando asas e voando"
+  },
+  {
+    "id": "d-397",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Tempo escorrendo pelo ralo"
+  },
+  {
+    "id": "d-398",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Sombra brigando com o dono"
+  },
+  {
+    "id": "d-399",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Boneco de neve tomando sol"
+  },
+  {
+    "id": "d-400",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Espantalho dançando funk"
+  },
+  {
+    "id": "d-401",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Estátua cansada de ficar parada"
+  },
+  {
+    "id": "d-402",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Manequim saindo da vitrine"
+  },
+  {
+    "id": "d-403",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Carro com pernas correndo"
+  },
+  {
+    "id": "d-404",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Avião com medo de voar"
+  },
+  {
+    "id": "d-405",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Barco afundando numa poça"
+  },
+  {
+    "id": "d-406",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Bicicleta sem roda"
+  },
+  {
+    "id": "d-407",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Elevador indo pro espaço"
+  },
+  {
+    "id": "d-408",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Escada que não leva a lugar nenhum"
+  },
+  {
+    "id": "d-409",
+    "category": "classico",
+    "level": "leve",
+    "prompt": "Porta no meio do deserto"
   }
 ]

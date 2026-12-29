@@ -109,10 +109,14 @@ export function StageView({ code }: { code: string }) {
                 {gameMeta.name}
               </h1>
               <div className="flex items-center gap-3 text-sm font-bold text-[#fff6e5]/70">
-                <span>
-                  {getIntensityLabel(room.config.gameId, room.config.intensity)}
-                </span>
-                <span>•</span>
+                {gameMeta.supportsIntensity && (
+                  <>
+                    <span>
+                      {getIntensityLabel(room.config.gameId, room.config.intensity)}
+                    </span>
+                    <span>•</span>
+                  </>
+                )}
                 <span className="tabular-nums">
                   Rodada {room.currentRound} / {room.config.rounds}
                 </span>

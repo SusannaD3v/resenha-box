@@ -174,46 +174,52 @@ export function RoomSetupView() {
             </div>
 
             {/* Nível + Categoria */}
-            <div
-              className={`grid gap-2.5 ${
-                selectedGame.supportsCategory ? "grid-cols-2" : "grid-cols-1"
-              }`}
-            >
-              <div className="flex flex-col gap-1.5">
-                <span className="text-xs font-bold text-[#fff6e5]/70">
-                  Nível
-                </span>
-                <AppSelect
-                  ariaLabel="Nível"
-                  value={
-                    mergesSpicyIntensity(gameId) && intensity === "sem-filtro"
-                      ? "acido"
-                      : intensity
-                  }
-                  onChange={setIntensity}
-                  options={getIntensityOptions(gameId)}
-                />
-              </div>
+            {(selectedGame.supportsIntensity || selectedGame.supportsCategory) && (
+              <div
+                className={`grid gap-2.5 ${
+                  selectedGame.supportsIntensity && selectedGame.supportsCategory
+                    ? "grid-cols-2"
+                    : "grid-cols-1"
+                }`}
+              >
+                {selectedGame.supportsIntensity && (
+                  <div className="flex flex-col gap-1.5">
+                    <span className="text-xs font-bold text-[#fff6e5]/70">
+                      Nível
+                    </span>
+                    <AppSelect
+                      ariaLabel="Nível"
+                      value={
+                        mergesSpicyIntensity(gameId) && intensity === "sem-filtro"
+                          ? "acido"
+                          : intensity
+                      }
+                      onChange={setIntensity}
+                      options={getIntensityOptions(gameId)}
+                    />
+                  </div>
+                )}
 
-              {selectedGame.supportsCategory && (
-                <div className="flex flex-col gap-1.5">
-                  <span className="text-xs font-bold text-[#fff6e5]/70">
-                    Categoria
-                  </span>
-                  <AppSelect
-                    ariaLabel="Categoria"
-                    value={category}
-                    onChange={setCategory}
-                    options={(Object.keys(CATEGORY_META) as GameCategory[]).map(
-                      (cat) => ({
-                        value: cat,
-                        label: CATEGORY_META[cat].label,
-                      })
-                    )}
-                  />
-                </div>
-              )}
-            </div>
+                {selectedGame.supportsCategory && (
+                  <div className="flex flex-col gap-1.5">
+                    <span className="text-xs font-bold text-[#fff6e5]/70">
+                      Categoria
+                    </span>
+                    <AppSelect
+                      ariaLabel="Categoria"
+                      value={category}
+                      onChange={setCategory}
+                      options={(Object.keys(CATEGORY_META) as GameCategory[]).map(
+                        (cat) => ({
+                          value: cat,
+                          label: CATEGORY_META[cat].label,
+                        })
+                      )}
+                    />
+                  </div>
+                )}
+              </div>
+            )}
 
             {/* Fibbage Timers */}
             {gameId === "fibbage" && (

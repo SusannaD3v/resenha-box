@@ -12,7 +12,7 @@ import {
   stopElevatorMusic,
   unlockAudio,
 } from "@/lib/sound-fx";
-import { INTENSITY_META, type RoomState } from "@/lib/types";
+import type { RoomState } from "@/lib/types";
 import { AvatarBadge } from "../../avatar-badge";
 import { ScoreboardView } from "../../scoreboard-view";
 import { ShotGlassIcon } from "../../ui/shot-glass-icon";
@@ -151,8 +151,6 @@ export function DrawfulStageTV({ room, dispatch }: Props) {
                 Drawful
               </h1>
               <div className="flex items-center gap-3 text-sm font-bold text-[#fff6e5]/70">
-                <span>{INTENSITY_META[room.config.intensity].label}</span>
-                <span>•</span>
                 <span className="tabular-nums">
                   Rodada {room.currentRound} / {room.config.rounds}
                 </span>

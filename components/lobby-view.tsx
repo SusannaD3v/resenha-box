@@ -229,9 +229,11 @@ export function LobbyView({ room, activePlayer }: LobbyViewProps) {
             <span className="rounded-lg bg-[#0e1026] border border-[#fff6e5]/15 px-3 py-1.5 text-[#fff6e5]/85">
               {room.config.rounds} rodadas
             </span>
-            <span className="rounded-lg bg-[#0e1026] border border-[#fff6e5]/15 px-3 py-1.5 text-[#fff6e5]/85">
-              {getIntensityLabel(room.config.gameId, room.config.intensity)}
-            </span>
+            {gameMeta.supportsIntensity && (
+              <span className="rounded-lg bg-[#0e1026] border border-[#fff6e5]/15 px-3 py-1.5 text-[#fff6e5]/85">
+                {getIntensityLabel(room.config.gameId, room.config.intensity)}
+              </span>
+            )}
             {gameMeta.supportsCategory && (
               <span className="rounded-lg bg-[#0e1026] border border-[#fff6e5]/15 px-3 py-1.5 text-[#fff6e5]/85">
                 {CATEGORY_META[room.config.category].label}

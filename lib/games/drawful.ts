@@ -1,7 +1,6 @@
 import drawfulDeck from "@/src/data/drawful.json";
 import {
   computeDrinkPenalties,
-  filterByIntensity,
   generateBotDoodleDataUrl,
   interpolatePrompt,
   normalizeText,
@@ -106,9 +105,8 @@ export function isDrawfulDuplicateLie(
 }
 
 export function startDrawfulRound(room: RoomState): RoomState {
-  const pool = filterByIntensity(DECK, room.config.intensity);
   const { picked, nextUsedIds } = pickUnusedItems(
-    pool,
+    DECK,
     room.players.length,
     room.usedPromptIds
   );

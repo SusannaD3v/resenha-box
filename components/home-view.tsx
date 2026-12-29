@@ -231,12 +231,14 @@ export function HomeView() {
                 <span className="rounded-lg bg-[#0e1026] border border-[#fff6e5]/15 px-2.5 py-1 text-[#fff6e5]/80">
                   {targetRoom.config.rounds} rodadas
                 </span>
-                <span className="rounded-lg bg-[#0e1026] border border-[#fff6e5]/15 px-2.5 py-1 text-[#fff6e5]/80">
-                  {getIntensityLabel(
-                    targetRoom.config.gameId,
-                    targetRoom.config.intensity
-                  )}
-                </span>
+                {GAME_META[targetRoom.config.gameId].supportsIntensity && (
+                  <span className="rounded-lg bg-[#0e1026] border border-[#fff6e5]/15 px-2.5 py-1 text-[#fff6e5]/80">
+                    {getIntensityLabel(
+                      targetRoom.config.gameId,
+                      targetRoom.config.intensity
+                    )}
+                  </span>
+                )}
                 {GAME_META[targetRoom.config.gameId].supportsCategory && (
                   <span className="rounded-lg bg-[#0e1026] border border-[#fff6e5]/15 px-2.5 py-1 text-[#fff6e5]/80">
                     {CATEGORY_META[targetRoom.config.category].label}
